@@ -1,0 +1,2282 @@
+[
+    {
+        "path":  "MelonLoader/Dependencies/CompatibilityLayers/Demeo.dll",
+        "size":  8704,
+        "sha256":  "ee26a3a57ab37154a7e6903619e1806f6c546603645eb3441d340eddd050b74a",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/ee26a3a57ab37154a7e6903619e1806f6c546603645eb3441d340eddd050b74a"
+    },
+    {
+        "path":  "MelonLoader/Dependencies/CompatibilityLayers/Demeo.pdb",
+        "size":  3296,
+        "sha256":  "f58e557f45a74266612100802a1bfc186bc72aad2d00f6d7754c883492088ab7",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/f58e557f45a74266612100802a1bfc186bc72aad2d00f6d7754c883492088ab7"
+    },
+    {
+        "path":  "MelonLoader/Dependencies/CompatibilityLayers/IPA.dll",
+        "size":  10240,
+        "sha256":  "f6cff76cb0a889eabc1be5721f51a05d2e77e37e0d477bc52e5179e37145d200",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/f6cff76cb0a889eabc1be5721f51a05d2e77e37e0d477bc52e5179e37145d200"
+    },
+    {
+        "path":  "MelonLoader/Dependencies/CompatibilityLayers/IPA.dll.mdb",
+        "size":  2331,
+        "sha256":  "bde09aacacde6a503ee0a65354b6d57f8001c47f383b72beb52b7136adef23c7",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/bde09aacacde6a503ee0a65354b6d57f8001c47f383b72beb52b7136adef23c7"
+    },
+    {
+        "path":  "MelonLoader/Dependencies/CompatibilityLayers/IPA.pdb",
+        "size":  3800,
+        "sha256":  "98a598d3bfbdda2228a2fc3aca25e9479ad5758eb297c8ea329ffac83cd7d87e",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/98a598d3bfbdda2228a2fc3aca25e9479ad5758eb297c8ea329ffac83cd7d87e"
+    },
+    {
+        "path":  "MelonLoader/Dependencies/CompatibilityLayers/Muse_Dash_Mono.dll",
+        "size":  9216,
+        "sha256":  "7de3884c08b5c0c374212004fcbd1aeb6bb1eedda67f60c5ec35623047768362",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/7de3884c08b5c0c374212004fcbd1aeb6bb1eedda67f60c5ec35623047768362"
+    },
+    {
+        "path":  "MelonLoader/Dependencies/CompatibilityLayers/Muse_Dash_Mono.dll.mdb",
+        "size":  1711,
+        "sha256":  "bc371f0b808d8ee143a4102f5a97e381df1be7c748f320ea40e023e070ad2304",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/bc371f0b808d8ee143a4102f5a97e381df1be7c748f320ea40e023e070ad2304"
+    },
+    {
+        "path":  "MelonLoader/Dependencies/CompatibilityLayers/Muse_Dash_Mono.pdb",
+        "size":  3136,
+        "sha256":  "f840eefb3e9f1f585d436448da630f17a3236bb0b994ca105246dcb0ad247233",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/f840eefb3e9f1f585d436448da630f17a3236bb0b994ca105246dcb0ad247233"
+    },
+    {
+        "path":  "MelonLoader/Dependencies/CompatibilityLayers/Stress_Level_Zero_Il2Cpp.deps.json",
+        "size":  517,
+        "sha256":  "e616e8af9744c236b80e1e0ab899bdab625d7bf3af4747f2499480db4919302b",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/e616e8af9744c236b80e1e0ab899bdab625d7bf3af4747f2499480db4919302b"
+    },
+    {
+        "path":  "MelonLoader/Dependencies/CompatibilityLayers/Stress_Level_Zero_Il2Cpp.dll",
+        "size":  6656,
+        "sha256":  "d1c0b9ddc245a1d373d44503f4093350d950cdceac114c4907e0e1bd1228c95c",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/d1c0b9ddc245a1d373d44503f4093350d950cdceac114c4907e0e1bd1228c95c"
+    },
+    {
+        "path":  "MelonLoader/Dependencies/Il2CppAssemblyGenerator/Il2CppAssemblyGenerator.deps.json",
+        "size":  514,
+        "sha256":  "b18a08bd55f02fcd99b134d35077c5b2abff078b9d61b89fda117ba3a3bc8abb",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/b18a08bd55f02fcd99b134d35077c5b2abff078b9d61b89fda117ba3a3bc8abb"
+    },
+    {
+        "path":  "MelonLoader/Dependencies/Il2CppAssemblyGenerator/Il2CppAssemblyGenerator.dll",
+        "size":  42496,
+        "sha256":  "4b9c8a48640befe1840f7ed0a1059db173b22b319c4f684ce7e1d8794802b4dc",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/4b9c8a48640befe1840f7ed0a1059db173b22b319c4f684ce7e1d8794802b4dc"
+    },
+    {
+        "path":  "MelonLoader/Dependencies/MonoBleedingEdgePatches/mscorlib.dll",
+        "size":  4631552,
+        "sha256":  "066a409f9228c9478d506d769978f0065fa42f9ccc97bfa266ee4451f4cbafad",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/066a409f9228c9478d506d769978f0065fa42f9ccc97bfa266ee4451f4cbafad"
+    },
+    {
+        "path":  "MelonLoader/Dependencies/MonoBleedingEdgePatches/System.Buffers.dll",
+        "size":  4608,
+        "sha256":  "762f8fdbe975e05b76be5fe996c53ce7c75e4a2830f2f50b02a5948ef6ba0aeb",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/762f8fdbe975e05b76be5fe996c53ce7c75e4a2830f2f50b02a5948ef6ba0aeb"
+    },
+    {
+        "path":  "MelonLoader/Dependencies/MonoBleedingEdgePatches/System.Collections.Immutable.dll",
+        "size":  259376,
+        "sha256":  "152b3a724ab5c95a7c5893baf38defb003ac467776e1d5c58972748f3bc5ff03",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/152b3a724ab5c95a7c5893baf38defb003ac467776e1d5c58972748f3bc5ff03"
+    },
+    {
+        "path":  "MelonLoader/Dependencies/MonoBleedingEdgePatches/System.ComponentModel.Composition.dll",
+        "size":  257024,
+        "sha256":  "68c7f8f8182cdf00685cebb656af26fcde72aa380888a1ee98ab986b58564544",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/68c7f8f8182cdf00685cebb656af26fcde72aa380888a1ee98ab986b58564544"
+    },
+    {
+        "path":  "MelonLoader/Dependencies/MonoBleedingEdgePatches/System.Configuration.dll",
+        "size":  124928,
+        "sha256":  "b4505aad4201fea717940591d5c7c59cd3d920f9c96d989ca98ab07e3208b034",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/b4505aad4201fea717940591d5c7c59cd3d920f9c96d989ca98ab07e3208b034"
+    },
+    {
+        "path":  "MelonLoader/Dependencies/MonoBleedingEdgePatches/System.Core.dll",
+        "size":  1113088,
+        "sha256":  "771dbf3f43fe24a8849ae78dc9640e3db9127d543f121e9a00740d71ef9ccab6",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/771dbf3f43fe24a8849ae78dc9640e3db9127d543f121e9a00740d71ef9ccab6"
+    },
+    {
+        "path":  "MelonLoader/Dependencies/MonoBleedingEdgePatches/System.Data.DataSetExtensions.dll",
+        "size":  29696,
+        "sha256":  "e52832d9ecf8e65d0d64e8207c457003c3b5f692dd6dd5628557155513ec000e",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/e52832d9ecf8e65d0d64e8207c457003c3b5f692dd6dd5628557155513ec000e"
+    },
+    {
+        "path":  "MelonLoader/Dependencies/MonoBleedingEdgePatches/System.Data.dll",
+        "size":  2125312,
+        "sha256":  "800d5211d0449beb99f0c5aa5107880917863c369052e4ac40cc005171c12ed8",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/800d5211d0449beb99f0c5aa5107880917863c369052e4ac40cc005171c12ed8"
+    },
+    {
+        "path":  "MelonLoader/Dependencies/MonoBleedingEdgePatches/System.dll",
+        "size":  2639360,
+        "sha256":  "b271ae651c463425d5f4e55579bd1fba4af246cce549e322e47f5b463783b326",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/b271ae651c463425d5f4e55579bd1fba4af246cce549e322e47f5b463783b326"
+    },
+    {
+        "path":  "MelonLoader/Dependencies/MonoBleedingEdgePatches/System.Drawing.dll",
+        "size":  489984,
+        "sha256":  "362930561b35e759e7ca642fb590621df0ab1041950d27bc7b5f54012f9620e9",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/362930561b35e759e7ca642fb590621df0ab1041950d27bc7b5f54012f9620e9"
+    },
+    {
+        "path":  "MelonLoader/Dependencies/MonoBleedingEdgePatches/System.EnterpriseServices.dll",
+        "size":  44544,
+        "sha256":  "0feb13072956cf69a80da4cad4c170f3ea80c9764454ac7b995fa0156fb21f79",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/0feb13072956cf69a80da4cad4c170f3ea80c9764454ac7b995fa0156fb21f79"
+    },
+    {
+        "path":  "MelonLoader/Dependencies/MonoBleedingEdgePatches/System.IO.Compression.dll",
+        "size":  114688,
+        "sha256":  "7baa41be268231ac9c582a854d8f5d5d0b1d9815dfd32f42abdd6530cc354abd",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/7baa41be268231ac9c582a854d8f5d5d0b1d9815dfd32f42abdd6530cc354abd"
+    },
+    {
+        "path":  "MelonLoader/Dependencies/MonoBleedingEdgePatches/System.IO.Compression.FileSystem.dll",
+        "size":  18432,
+        "sha256":  "44908b620784ac1c9caa4272cef69e6872b3786240f89a20b3caef81873a7fb2",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/44908b620784ac1c9caa4272cef69e6872b3786240f89a20b3caef81873a7fb2"
+    },
+    {
+        "path":  "MelonLoader/Dependencies/MonoBleedingEdgePatches/System.Memory.dll",
+        "size":  4608,
+        "sha256":  "c4f030a2cba7da7cdcf493257c24560e203d355904aee490d645a935842f834a",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/c4f030a2cba7da7cdcf493257c24560e203d355904aee490d645a935842f834a"
+    },
+    {
+        "path":  "MelonLoader/Dependencies/MonoBleedingEdgePatches/System.Net.Http.dll",
+        "size":  122880,
+        "sha256":  "1e979a8532060193273b2024b80556e83ec3155cbb041326b8707de706791db3",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/1e979a8532060193273b2024b80556e83ec3155cbb041326b8707de706791db3"
+    },
+    {
+        "path":  "MelonLoader/Dependencies/MonoBleedingEdgePatches/System.Numerics.dll",
+        "size":  119296,
+        "sha256":  "18ae2faab369ef13f93a95716664eac1b984488a03d8bdad34b5d4c7a2b0f28b",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/18ae2faab369ef13f93a95716664eac1b984488a03d8bdad34b5d4c7a2b0f28b"
+    },
+    {
+        "path":  "MelonLoader/Dependencies/MonoBleedingEdgePatches/System.Runtime.CompilerServices.Unsafe.6.0.dll",
+        "size":  19256,
+        "sha256":  "fd67abc4c4af10affbcd42fd68a2a7bc361b26714afe6965d4d0d139459d8297",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/fd67abc4c4af10affbcd42fd68a2a7bc361b26714afe6965d4d0d139459d8297"
+    },
+    {
+        "path":  "MelonLoader/Dependencies/MonoBleedingEdgePatches/System.Runtime.CompilerServices.Unsafe.dll",
+        "size":  16768,
+        "sha256":  "bfc8f02a96934786ca5a0514a3b657021c12542e215e94b78fdcc74bfeffe3d3",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/bfc8f02a96934786ca5a0514a3b657021c12542e215e94b78fdcc74bfeffe3d3"
+    },
+    {
+        "path":  "MelonLoader/Dependencies/MonoBleedingEdgePatches/System.Runtime.dll",
+        "size":  12288,
+        "sha256":  "e0a7334b7ba419aaab6bd3bb6992d693e689341a9178172c9bf99c2aa6a085bd",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/e0a7334b7ba419aaab6bd3bb6992d693e689341a9178172c9bf99c2aa6a085bd"
+    },
+    {
+        "path":  "MelonLoader/Dependencies/MonoBleedingEdgePatches/System.Runtime.Serialization.dll",
+        "size":  934400,
+        "sha256":  "c9eb8f87514696b7e8aee703b5dbc959d4d317dcdaa0ebe2f7f717d316a3fa58",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/c9eb8f87514696b7e8aee703b5dbc959d4d317dcdaa0ebe2f7f717d316a3fa58"
+    },
+    {
+        "path":  "MelonLoader/Dependencies/MonoBleedingEdgePatches/System.Security.Cryptography.Cng.dll",
+        "size":  18824,
+        "sha256":  "5beb0246fc8cbc617fd7d18dd1f520da8dbbb7ec820e5834d53352836a99bda1",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/5beb0246fc8cbc617fd7d18dd1f520da8dbbb7ec820e5834d53352836a99bda1"
+    },
+    {
+        "path":  "MelonLoader/Dependencies/MonoBleedingEdgePatches/System.Security.dll",
+        "size":  320000,
+        "sha256":  "f54ba987619737424586ce30f5f1e12c1a9580312f905c83a22a62a45d69c41d",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/f54ba987619737424586ce30f5f1e12c1a9580312f905c83a22a62a45d69c41d"
+    },
+    {
+        "path":  "MelonLoader/Dependencies/MonoBleedingEdgePatches/System.ServiceModel.Internals.dll",
+        "size":  215040,
+        "sha256":  "09a4f3e9bcedbc7e657650ff3bd60982f433aa0e7a70a62cd65b4480cd2ffe8c",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/09a4f3e9bcedbc7e657650ff3bd60982f433aa0e7a70a62cd65b4480cd2ffe8c"
+    },
+    {
+        "path":  "MelonLoader/Dependencies/MonoBleedingEdgePatches/System.Transactions.dll",
+        "size":  35328,
+        "sha256":  "c1f1b908005857162d29273c6ab144b802fd5df4dc4e44f599da4aa0aad02b49",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/c1f1b908005857162d29273c6ab144b802fd5df4dc4e44f599da4aa0aad02b49"
+    },
+    {
+        "path":  "MelonLoader/Dependencies/MonoBleedingEdgePatches/System.Xml.dll",
+        "size":  3160064,
+        "sha256":  "a741ab74c7763758c716ec0ddfb902708e5446053d02400c9cd7d1f9cd0f69a3",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/a741ab74c7763758c716ec0ddfb902708e5446053d02400c9cd7d1f9cd0f69a3"
+    },
+    {
+        "path":  "MelonLoader/Dependencies/MonoBleedingEdgePatches/System.Xml.Linq.dll",
+        "size":  136704,
+        "sha256":  "e8236d3e1b6e115547ab4ce92e522feb552d76c388fb741f398af070677fd863",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/e8236d3e1b6e115547ab4ce92e522feb552d76c388fb741f398af070677fd863"
+    },
+    {
+        "path":  "MelonLoader/Dependencies/NetStandardPatches/System.Configuration.dll",
+        "size":  124928,
+        "sha256":  "f72c6c78a7c4c76b59184ea38c3efcc65ecca45b157deb8ae508eed83a6d88b2",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/f72c6c78a7c4c76b59184ea38c3efcc65ecca45b157deb8ae508eed83a6d88b2"
+    },
+    {
+        "path":  "MelonLoader/Dependencies/NetStandardPatches/System.Core.dll",
+        "size":  265728,
+        "sha256":  "5aa2b8ffe185461e16256b966802d6aca117d19728cc0c7455cb5f91fd7e0123",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/5aa2b8ffe185461e16256b966802d6aca117d19728cc0c7455cb5f91fd7e0123"
+    },
+    {
+        "path":  "MelonLoader/Dependencies/NetStandardPatches/System.dll",
+        "size":  1679360,
+        "sha256":  "862e789e52b83b86f32f612a11e0d8d3c32ac90b4df82f01b755f7240e581ab4",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/862e789e52b83b86f32f612a11e0d8d3c32ac90b4df82f01b755f7240e581ab4"
+    },
+    {
+        "path":  "MelonLoader/Dependencies/NetStandardPatches/System.Xml.dll",
+        "size":  1270272,
+        "sha256":  "3a7d4c5915516e44ce5d281fbb108b22d43c1342cbc3cee5e40762f24bf56a5f",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/3a7d4c5915516e44ce5d281fbb108b22d43c1342cbc3cee5e40762f24bf56a5f"
+    },
+    {
+        "path":  "MelonLoader/Dependencies/SupportModules/Il2Cpp.deps.json",
+        "size":  463,
+        "sha256":  "d4543683915bc7160ef8f5910ee961132df2c26c2f2824fbf96905ac48890c10",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/d4543683915bc7160ef8f5910ee961132df2c26c2f2824fbf96905ac48890c10"
+    },
+    {
+        "path":  "MelonLoader/Dependencies/SupportModules/Il2Cpp.dll",
+        "size":  36352,
+        "sha256":  "2ab2fd9858c4d97457e3ec2f74f4d8ff3a9296e95ceaab079cdbda2302453743",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/2ab2fd9858c4d97457e3ec2f74f4d8ff3a9296e95ceaab079cdbda2302453743"
+    },
+    {
+        "path":  "MelonLoader/Dependencies/SupportModules/Mono.dll",
+        "size":  14848,
+        "sha256":  "ddf46054be5cb2855131e2b402197dda03bf74e3b0e6dbdd011dd572afc848f8",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/ddf46054be5cb2855131e2b402197dda03bf74e3b0e6dbdd011dd572afc848f8"
+    },
+    {
+        "path":  "MelonLoader/Dependencies/SupportModules/Mono.dll.mdb",
+        "size":  3656,
+        "sha256":  "90a5cc3071ac5696f39c06ec4833a4049f1218cbc2cbe0819e4cd7e265089bcb",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/90a5cc3071ac5696f39c06ec4833a4049f1218cbc2cbe0819e4cd7e265089bcb"
+    },
+    {
+        "path":  "MelonLoader/Dependencies/SupportModules/Mono.pdb",
+        "size":  5160,
+        "sha256":  "8d759bd63267e079275eab5152ed690a6945b4cc0b097101d7b1ad369dcf0a5d",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/8d759bd63267e079275eab5152ed690a6945b4cc0b097101d7b1ad369dcf0a5d"
+    },
+    {
+        "path":  "MelonLoader/Documentation/CHANGELOG.md",
+        "size":  121522,
+        "sha256":  "6896ef65bf98706bffb81c7c8a970182717018e57e347a65e6235aa8b9e6ec6a",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/6896ef65bf98706bffb81c7c8a970182717018e57e347a65e6235aa8b9e6ec6a"
+    },
+    {
+        "path":  "MelonLoader/Documentation/LICENSE.md",
+        "size":  10953,
+        "sha256":  "689a30a20770a4239ec0a994262fde506052b256f3887582f2d51b6974c20b09",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/689a30a20770a4239ec0a994262fde506052b256f3887582f2d51b6974c20b09"
+    },
+    {
+        "path":  "MelonLoader/Documentation/NOTICE.txt",
+        "size":  199,
+        "sha256":  "081981b2760e887cd845ac478bef503b3b61269b0f3c42007800fa6e00078258",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/081981b2760e887cd845ac478bef503b3b61269b0f3c42007800fa6e00078258"
+    },
+    {
+        "path":  "MelonLoader/Documentation/README.md",
+        "size":  19267,
+        "sha256":  "35738dc7ed6804a013829d77ecc6d203bf42577a7650b40b4cc456edc4811f57",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/35738dc7ed6804a013829d77ecc6d203bf42577a7650b40b4cc456edc4811f57"
+    },
+    {
+        "path":  "MelonLoader/net35/0Harmony.dll",
+        "size":  263168,
+        "sha256":  "9710c782b13742fa23b9fc2c3608263ba6f1d08ef1342898fc26a8f539d3f247",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/9710c782b13742fa23b9fc2c3608263ba6f1d08ef1342898fc26a8f539d3f247"
+    },
+    {
+        "path":  "MelonLoader/net35/AsmResolver.dll",
+        "size":  71680,
+        "sha256":  "b225fcc32e88951fe491913cc25cbc08b3b003b553f79f566569a64139e08acb",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/b225fcc32e88951fe491913cc25cbc08b3b003b553f79f566569a64139e08acb"
+    },
+    {
+        "path":  "MelonLoader/net35/AsmResolver.DotNet.dll",
+        "size":  562688,
+        "sha256":  "eab87d5bae62e8b69cf0dd6d163ff2b2e5ba0954e105089ce4c061d9418d634d",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/eab87d5bae62e8b69cf0dd6d163ff2b2e5ba0954e105089ce4c061d9418d634d"
+    },
+    {
+        "path":  "MelonLoader/net35/AsmResolver.PE.dll",
+        "size":  397312,
+        "sha256":  "3c38692fd181af0f90d54c4b3525a663d1ede4008b6c796a8b7008c4c464a5c2",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/3c38692fd181af0f90d54c4b3525a663d1ede4008b6c796a8b7008c4c464a5c2"
+    },
+    {
+        "path":  "MelonLoader/net35/AsmResolver.PE.File.dll",
+        "size":  42496,
+        "sha256":  "918529a38b421751960c7b11ad2f174cf692b111fbcfcc275b39f683e63040b6",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/918529a38b421751960c7b11ad2f174cf692b111fbcfcc275b39f683e63040b6"
+    },
+    {
+        "path":  "MelonLoader/net35/AssetRipper.Primitives.dll",
+        "size":  22016,
+        "sha256":  "80d06dca66453b0fc8aa0ee001d817d076e8e1cb71347e78d22fceae25f3f48f",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/80d06dca66453b0fc8aa0ee001d817d076e8e1cb71347e78d22fceae25f3f48f"
+    },
+    {
+        "path":  "MelonLoader/net35/AssetsTools.NET.dll",
+        "size":  208384,
+        "sha256":  "6d2dc18921a3fe723e9de7835c4f1ecee055ea3ef73c278411ecb6b16c213a7c",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/6d2dc18921a3fe723e9de7835c4f1ecee055ea3ef73c278411ecb6b16c213a7c"
+    },
+    {
+        "path":  "MelonLoader/net35/bHapticsLib.dll",
+        "size":  48640,
+        "sha256":  "b3fdfde20e01cfdbab8f151f1d1d1cf43f3f6789da106e813d20eab174671e86",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/b3fdfde20e01cfdbab8f151f1d1d1cf43f3f6789da106e813d20eab174671e86"
+    },
+    {
+        "path":  "MelonLoader/net35/IndexRange.dll",
+        "size":  10240,
+        "sha256":  "58022ec83cf23517bafe8bfa1d5f1de37a3672a31bdd73f22a7673f08bbc9dac",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/58022ec83cf23517bafe8bfa1d5f1de37a3672a31bdd73f22a7673f08bbc9dac"
+    },
+    {
+        "path":  "MelonLoader/net35/MelonLoader.dll",
+        "size":  1951744,
+        "sha256":  "7c0e8c59a4ec02cbcaec91d0393e7caf9886f21d00ad35984b7013bca695225b",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/7c0e8c59a4ec02cbcaec91d0393e7caf9886f21d00ad35984b7013bca695225b"
+    },
+    {
+        "path":  "MelonLoader/net35/MelonLoader.dll.mdb",
+        "size":  248364,
+        "sha256":  "d1bef08feb430c09bb7c410d71a7032f653d86c9f7dd4de9f1d407f9e81b286c",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/d1bef08feb430c09bb7c410d71a7032f653d86c9f7dd4de9f1d407f9e81b286c"
+    },
+    {
+        "path":  "MelonLoader/net35/MelonLoader.pdb",
+        "size":  216584,
+        "sha256":  "fb303be5d6d9d78843c78b2e489e2becd98df1597330457de505ef4976f01c88",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/fb303be5d6d9d78843c78b2e489e2becd98df1597330457de505ef4976f01c88"
+    },
+    {
+        "path":  "MelonLoader/net35/MelonLoader.xml",
+        "size":  691873,
+        "sha256":  "d0313dd7f017cda53629b02da3ab631d7ce1b5beec2eb1e0476ea2544c84a030",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/d0313dd7f017cda53629b02da3ab631d7ce1b5beec2eb1e0476ea2544c84a030"
+    },
+    {
+        "path":  "MelonLoader/net35/Mono.Cecil.dll",
+        "size":  339456,
+        "sha256":  "7ae470288fff4a402899c254d0a76cefef55877f5c54f96e83c797cc5bb6e2f6",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/7ae470288fff4a402899c254d0a76cefef55877f5c54f96e83c797cc5bb6e2f6"
+    },
+    {
+        "path":  "MelonLoader/net35/Mono.Cecil.Mdb.dll",
+        "size":  43008,
+        "sha256":  "5896d1898f616701fff18f3b2c71e6b844d2390ef9f41e1c5fccce8cb27c698e",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/5896d1898f616701fff18f3b2c71e6b844d2390ef9f41e1c5fccce8cb27c698e"
+    },
+    {
+        "path":  "MelonLoader/net35/Mono.Cecil.Pdb.dll",
+        "size":  86528,
+        "sha256":  "174db44a067f58561510af746f3caeb032037762c57a31c8d9ee32db25174984",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/174db44a067f58561510af746f3caeb032037762c57a31c8d9ee32db25174984"
+    },
+    {
+        "path":  "MelonLoader/net35/Mono.Cecil.Rocks.dll",
+        "size":  27648,
+        "sha256":  "54ac539fb5ddc8b44c0e9acd0fcb7324f89d1a072edf8ebc1b06dd691e3d3927",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/54ac539fb5ddc8b44c0e9acd0fcb7324f89d1a072edf8ebc1b06dd691e3d3927"
+    },
+    {
+        "path":  "MelonLoader/net35/MonoMod.Backports.dll",
+        "size":  242688,
+        "sha256":  "689c38424ffa30089957f3f3f8942ebf179c15f7330f3f90e479054d0b0d6003",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/689c38424ffa30089957f3f3f8942ebf179c15f7330f3f90e479054d0b0d6003"
+    },
+    {
+        "path":  "MelonLoader/net35/MonoMod.exe",
+        "size":  67072,
+        "sha256":  "fbc729be008c9c22de637f871877dce5366583a3206d5e484807184f11e38285",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/fbc729be008c9c22de637f871877dce5366583a3206d5e484807184f11e38285"
+    },
+    {
+        "path":  "MelonLoader/net35/MonoMod.ILHelpers.dll",
+        "size":  6656,
+        "sha256":  "8353ade0183f57ca1df618d2aed117262366fd2fe98e1776373f392b8d33c9f9",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/8353ade0183f57ca1df618d2aed117262366fd2fe98e1776373f392b8d33c9f9"
+    },
+    {
+        "path":  "MelonLoader/net35/MonoMod.RuntimeDetour.dll",
+        "size":  108032,
+        "sha256":  "6120a4a1fa3287b149f408eeac04c017c6453e8fd69dbc5d12f1489c087385ab",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/6120a4a1fa3287b149f408eeac04c017c6453e8fd69dbc5d12f1489c087385ab"
+    },
+    {
+        "path":  "MelonLoader/net35/MonoMod.Utils.dll",
+        "size":  188416,
+        "sha256":  "c764fa0141e3b9308ae25808baea11feabc0b4843ecfc28ec5c5cc470d6ab420",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/c764fa0141e3b9308ae25808baea11feabc0b4843ecfc28ec5c5cc470d6ab420"
+    },
+    {
+        "path":  "MelonLoader/net35/Newtonsoft.Json.dll",
+        "size":  524200,
+        "sha256":  "4a3d7bbaa2c347c2f98fa06a7324ebf311f696d9965e9ba0a81a56219420ce01",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/4a3d7bbaa2c347c2f98fa06a7324ebf311f696d9965e9ba0a81a56219420ce01"
+    },
+    {
+        "path":  "MelonLoader/net35/Tomlet.dll",
+        "size":  104448,
+        "sha256":  "0110544d80cd1ef83707a42b07362bf496c514baa31a694e9c20ce572e7870de",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/0110544d80cd1ef83707a42b07362bf496c514baa31a694e9c20ce572e7870de"
+    },
+    {
+        "path":  "MelonLoader/net35/ValueTupleBridge.dll",
+        "size":  31744,
+        "sha256":  "7d90cbb7c50467e22d2be3e008e5a2e29581c0a9dabf63d89a07c91f5b32d4f8",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/7d90cbb7c50467e22d2be3e008e5a2e29581c0a9dabf63d89a07c91f5b32d4f8"
+    },
+    {
+        "path":  "MelonLoader/net35/WebSocketDotNet.dll",
+        "size":  36864,
+        "sha256":  "ba8679a52549784963c2544ef401aba87a57d7589e5f8593ef31fdf377f0a314",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/ba8679a52549784963c2544ef401aba87a57d7589e5f8593ef31fdf377f0a314"
+    },
+    {
+        "path":  "MelonLoader/net472/0Harmony.dll",
+        "size":  264704,
+        "sha256":  "9846eb9edf64a5e2473342c75b8c5ab37293fb4c27418bc7a5b9a156aa0d7214",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/9846eb9edf64a5e2473342c75b8c5ab37293fb4c27418bc7a5b9a156aa0d7214"
+    },
+    {
+        "path":  "MelonLoader/net472/AsmResolver.dll",
+        "size":  67072,
+        "sha256":  "22529c0e1bab7779af0e20ce1180475a48fd78cdbfdad01a38e645a09b1fdca0",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/22529c0e1bab7779af0e20ce1180475a48fd78cdbfdad01a38e645a09b1fdca0"
+    },
+    {
+        "path":  "MelonLoader/net472/AsmResolver.DotNet.dll",
+        "size":  566272,
+        "sha256":  "7f53dc524bd427389b0be3caefef37393b44fdf7fad73cb3d95ce36178b7855b",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/7f53dc524bd427389b0be3caefef37393b44fdf7fad73cb3d95ce36178b7855b"
+    },
+    {
+        "path":  "MelonLoader/net472/AsmResolver.PE.dll",
+        "size":  399360,
+        "sha256":  "538f353f338f8d0e483cda6fc1144bc1b2ef85c50adf6210e8cfe64124dff278",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/538f353f338f8d0e483cda6fc1144bc1b2ef85c50adf6210e8cfe64124dff278"
+    },
+    {
+        "path":  "MelonLoader/net472/AsmResolver.PE.File.dll",
+        "size":  42496,
+        "sha256":  "041b450e31bd473d5ef64ee07c1f0f4e273468b562a321be62a91b3119a061dc",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/041b450e31bd473d5ef64ee07c1f0f4e273468b562a321be62a91b3119a061dc"
+    },
+    {
+        "path":  "MelonLoader/net472/AssetRipper.Primitives.dll",
+        "size":  33280,
+        "sha256":  "f3acf4f3ae593a4dcf5c31c4835a4fbedeb5f8a73b8acd5d8f592354910bb557",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/f3acf4f3ae593a4dcf5c31c4835a4fbedeb5f8a73b8acd5d8f592354910bb557"
+    },
+    {
+        "path":  "MelonLoader/net472/AssetsTools.NET.dll",
+        "size":  207872,
+        "sha256":  "9e04a8fb2040866827981f00d0c212dbfd4bdeb72ea4d659a7b206d4b7608d58",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/9e04a8fb2040866827981f00d0c212dbfd4bdeb72ea4d659a7b206d4b7608d58"
+    },
+    {
+        "path":  "MelonLoader/net472/bHapticsLib.dll",
+        "size":  49664,
+        "sha256":  "4f2b0b41a86230ba6918b7a0d35b31a1b220273d6776c17c34cdcfbb82132d15",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/4f2b0b41a86230ba6918b7a0d35b31a1b220273d6776c17c34cdcfbb82132d15"
+    },
+    {
+        "path":  "MelonLoader/net472/IndexRange.dll",
+        "size":  11776,
+        "sha256":  "d70e5e09c477fa402db5b1de973b9b457dec4ce2048985b24a85d06e9af14595",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/d70e5e09c477fa402db5b1de973b9b457dec4ce2048985b24a85d06e9af14595"
+    },
+    {
+        "path":  "MelonLoader/net472/MelonLoader.dll",
+        "size":  1951232,
+        "sha256":  "2c4e6079a6c46ed8a6f7411980255b69095835d3b1ae9d702d9582cc26ec31ac",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/2c4e6079a6c46ed8a6f7411980255b69095835d3b1ae9d702d9582cc26ec31ac"
+    },
+    {
+        "path":  "MelonLoader/net472/MelonLoader.pdb",
+        "size":  216716,
+        "sha256":  "e7cdf1d1a765e052586da7b74a5cec499cfc926b7b78dadf3c69fc509ce3c42f",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/e7cdf1d1a765e052586da7b74a5cec499cfc926b7b78dadf3c69fc509ce3c42f"
+    },
+    {
+        "path":  "MelonLoader/net472/MelonLoader.xml",
+        "size":  691873,
+        "sha256":  "d0313dd7f017cda53629b02da3ab631d7ce1b5beec2eb1e0476ea2544c84a030",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/d0313dd7f017cda53629b02da3ab631d7ce1b5beec2eb1e0476ea2544c84a030"
+    },
+    {
+        "path":  "MelonLoader/net472/Microsoft.Bcl.HashCode.dll",
+        "size":  23424,
+        "sha256":  "76b1260ce747a317e9b514433b89a81b038411fcabddc6f9c7dbabb0742d8b81",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/76b1260ce747a317e9b514433b89a81b038411fcabddc6f9c7dbabb0742d8b81"
+    },
+    {
+        "path":  "MelonLoader/net472/Mono.Cecil.dll",
+        "size":  363008,
+        "sha256":  "c41bdb9ffd3c5f6e17d2382c1012d73703e035e3f1100245fdd4e08c8dc6eb5b",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/c41bdb9ffd3c5f6e17d2382c1012d73703e035e3f1100245fdd4e08c8dc6eb5b"
+    },
+    {
+        "path":  "MelonLoader/net472/Mono.Cecil.Mdb.dll",
+        "size":  43520,
+        "sha256":  "570a437dea0271d1d5c8b7d6a408b0b2635bdb0e8b8d5051878f3e7fca087f89",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/570a437dea0271d1d5c8b7d6a408b0b2635bdb0e8b8d5051878f3e7fca087f89"
+    },
+    {
+        "path":  "MelonLoader/net472/Mono.Cecil.Pdb.dll",
+        "size":  90112,
+        "sha256":  "50a1a1a79dc86fcfb8b51249b5325a10dd93d193c52999cf6775d25030a4e606",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/50a1a1a79dc86fcfb8b51249b5325a10dd93d193c52999cf6775d25030a4e606"
+    },
+    {
+        "path":  "MelonLoader/net472/Mono.Cecil.Rocks.dll",
+        "size":  29696,
+        "sha256":  "842e09959084eda733aab1a5354d7af79e29594f4d8b91c8792103e5c755ed9b",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/842e09959084eda733aab1a5354d7af79e29594f4d8b91c8792103e5c755ed9b"
+    },
+    {
+        "path":  "MelonLoader/net472/MonoMod.Backports.dll",
+        "size":  117760,
+        "sha256":  "6db3486eb3bfc458c770d61a1391569000cd871dcc7160fb3da2cbfe8d98601a",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/6db3486eb3bfc458c770d61a1391569000cd871dcc7160fb3da2cbfe8d98601a"
+    },
+    {
+        "path":  "MelonLoader/net472/MonoMod.exe",
+        "size":  67584,
+        "sha256":  "fddeae2409911135a1b690a9e5ab996a3d3b08b9bb62056cc3466b82ea30b658",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/fddeae2409911135a1b690a9e5ab996a3d3b08b9bb62056cc3466b82ea30b658"
+    },
+    {
+        "path":  "MelonLoader/net472/MonoMod.ILHelpers.dll",
+        "size":  6656,
+        "sha256":  "20df341949b81662e09787e42b66ac3fea601d4cf4b717294f2d72a80860e4ec",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/20df341949b81662e09787e42b66ac3fea601d4cf4b717294f2d72a80860e4ec"
+    },
+    {
+        "path":  "MelonLoader/net472/MonoMod.RuntimeDetour.dll",
+        "size":  112128,
+        "sha256":  "bd7230c2f2b084ab26a3ec5501023020bc17f47eeb6cfaddd1e34fadb656eefb",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/bd7230c2f2b084ab26a3ec5501023020bc17f47eeb6cfaddd1e34fadb656eefb"
+    },
+    {
+        "path":  "MelonLoader/net472/MonoMod.Utils.dll",
+        "size":  197632,
+        "sha256":  "814a6311e9831ee87e93e0fd34451f274cb1d8103629b6b517fc861374f9ec3f",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/814a6311e9831ee87e93e0fd34451f274cb1d8103629b6b517fc861374f9ec3f"
+    },
+    {
+        "path":  "MelonLoader/net472/Newtonsoft.Json.dll",
+        "size":  721320,
+        "sha256":  "f0c07af0e84d4dd4da4bd7823ba4535bc0481b3bf623ed40b659b68147a6bb75",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/f0c07af0e84d4dd4da4bd7823ba4535bc0481b3bf623ed40b659b68147a6bb75"
+    },
+    {
+        "path":  "MelonLoader/net472/System.Buffers.dll",
+        "size":  20856,
+        "sha256":  "accccfbe45d9f08ffeed9916e37b33e98c65be012cfff6e7fa7b67210ce1fefb",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/accccfbe45d9f08ffeed9916e37b33e98c65be012cfff6e7fa7b67210ce1fefb"
+    },
+    {
+        "path":  "MelonLoader/net472/System.Memory.dll",
+        "size":  142240,
+        "sha256":  "bf3fb84664f4097f1a8a9bc71a51dcf8cf1a905d4080a4d290da1730866e856f",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/bf3fb84664f4097f1a8a9bc71a51dcf8cf1a905d4080a4d290da1730866e856f"
+    },
+    {
+        "path":  "MelonLoader/net472/System.Numerics.Vectors.dll",
+        "size":  115856,
+        "sha256":  "1d3ef8698281e7cf7371d1554afef5872b39f96c26da772210a33da041ba1183",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/1d3ef8698281e7cf7371d1554afef5872b39f96c26da772210a33da041ba1183"
+    },
+    {
+        "path":  "MelonLoader/net472/System.Runtime.CompilerServices.Unsafe.dll",
+        "size":  16768,
+        "sha256":  "66409f670315afe8610f17a4d3a1ee52d72b6a46c544cec97544e8385f90ad74",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/66409f670315afe8610f17a4d3a1ee52d72b6a46c544cec97544e8385f90ad74"
+    },
+    {
+        "path":  "MelonLoader/net472/System.ValueTuple.dll",
+        "size":  25232,
+        "sha256":  "e905d102585b22c6df04f219af5cbdbfa7bc165979e9788b62df6dcc165e10f4",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/e905d102585b22c6df04f219af5cbdbfa7bc165979e9788b62df6dcc165e10f4"
+    },
+    {
+        "path":  "MelonLoader/net472/Tomlet.dll",
+        "size":  104448,
+        "sha256":  "0110544d80cd1ef83707a42b07362bf496c514baa31a694e9c20ce572e7870de",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/0110544d80cd1ef83707a42b07362bf496c514baa31a694e9c20ce572e7870de"
+    },
+    {
+        "path":  "MelonLoader/net472/WebSocketDotNet.dll",
+        "size":  53760,
+        "sha256":  "e8d266e754193f5970c108f7e8b9664d5c09a5718b5f932392ea4ab311260e9f",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/e8d266e754193f5970c108f7e8b9664d5c09a5718b5f932392ea4ab311260e9f"
+    },
+    {
+        "path":  "MelonLoader/net6/0Harmony.dll",
+        "size":  264192,
+        "sha256":  "6c898933b52149e8bcf6722305c7e4d94add47c9e53b364096f91721624c0877",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/6c898933b52149e8bcf6722305c7e4d94add47c9e53b364096f91721624c0877"
+    },
+    {
+        "path":  "MelonLoader/net6/AsmResolver.dll",
+        "size":  67584,
+        "sha256":  "64b50030b34654f12805ec4d2848551e431c5f0bcd65cd70d6fe2845f715fb12",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/64b50030b34654f12805ec4d2848551e431c5f0bcd65cd70d6fe2845f715fb12"
+    },
+    {
+        "path":  "MelonLoader/net6/AsmResolver.DotNet.dll",
+        "size":  561664,
+        "sha256":  "045bcdf32427f9bd39bee2620c470372583935c8e89b360931e467dd191d46d1",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/045bcdf32427f9bd39bee2620c470372583935c8e89b360931e467dd191d46d1"
+    },
+    {
+        "path":  "MelonLoader/net6/AsmResolver.PE.dll",
+        "size":  397824,
+        "sha256":  "6ba6d56bf5fd3dd18233b56606a7ed1d42b8c93977b5375716771bf13ea36a1e",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/6ba6d56bf5fd3dd18233b56606a7ed1d42b8c93977b5375716771bf13ea36a1e"
+    },
+    {
+        "path":  "MelonLoader/net6/AsmResolver.PE.File.dll",
+        "size":  40960,
+        "sha256":  "8246433a1a6fb4c012c1814acee8a4ff24f3a4fac593569f6a1e343e68c9d8ee",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/8246433a1a6fb4c012c1814acee8a4ff24f3a4fac593569f6a1e343e68c9d8ee"
+    },
+    {
+        "path":  "MelonLoader/net6/AssetRipper.Primitives.dll",
+        "size":  29184,
+        "sha256":  "681ba26fd356d9263fdf6afeb1b8f8506802a9503ffa80c9d21e0c4a46743a28",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/681ba26fd356d9263fdf6afeb1b8f8506802a9503ffa80c9d21e0c4a46743a28"
+    },
+    {
+        "path":  "MelonLoader/net6/AssetsTools.NET.dll",
+        "size":  207872,
+        "sha256":  "60aa43d8fc284c1599b478e8e197e915979fe5b31df7f3f3dd446e78d2435959",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/60aa43d8fc284c1599b478e8e197e915979fe5b31df7f3f3dd446e78d2435959"
+    },
+    {
+        "path":  "MelonLoader/net6/bHapticsLib.dll",
+        "size":  49664,
+        "sha256":  "c80ba400773d65498b0139945f7a8096630cc37672e4b64c2f54cbc244811f3f",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/c80ba400773d65498b0139945f7a8096630cc37672e4b64c2f54cbc244811f3f"
+    },
+    {
+        "path":  "MelonLoader/net6/Iced.dll",
+        "size":  1896448,
+        "sha256":  "f058c01321b4cdfc9b9151879e88e59571c8d0ba176fbcf95bc936a8f3d073ed",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/f058c01321b4cdfc9b9151879e88e59571c8d0ba176fbcf95bc936a8f3d073ed"
+    },
+    {
+        "path":  "MelonLoader/net6/Il2CppInterop.Common.dll",
+        "size":  41472,
+        "sha256":  "afa35eb0822336a17d00071ec49e4e2ecaff6f3861e1ae73e4f0963c88610b3e",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/afa35eb0822336a17d00071ec49e4e2ecaff6f3861e1ae73e4f0963c88610b3e"
+    },
+    {
+        "path":  "MelonLoader/net6/Il2CppInterop.Generator.dll",
+        "size":  219648,
+        "sha256":  "84de44214abf234a419a991f0b9dc91e2e39fceb2cc0a4136a79fa369777ff23",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/84de44214abf234a419a991f0b9dc91e2e39fceb2cc0a4136a79fa369777ff23"
+    },
+    {
+        "path":  "MelonLoader/net6/Il2CppInterop.HarmonySupport.dll",
+        "size":  26624,
+        "sha256":  "f64c53d389fc76a910ffab86f7ac6d27e437b0c7c0c60918565a5d9f34f8ad06",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/f64c53d389fc76a910ffab86f7ac6d27e437b0c7c0c60918565a5d9f34f8ad06"
+    },
+    {
+        "path":  "MelonLoader/net6/Il2CppInterop.Runtime.dll",
+        "size":  284672,
+        "sha256":  "3878ce0ba0c60385f76f2ba37e07ad0ee3649d019703aec8695db3402abeedd7",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/3878ce0ba0c60385f76f2ba37e07ad0ee3649d019703aec8695db3402abeedd7"
+    },
+    {
+        "path":  "MelonLoader/net6/IndexRange.dll",
+        "size":  20840,
+        "sha256":  "4117e1e2273763a95ca2bd69a4ab4b092317bafbe53b3dad7531af4cd751e0a6",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/4117e1e2273763a95ca2bd69a4ab4b092317bafbe53b3dad7531af4cd751e0a6"
+    },
+    {
+        "path":  "MelonLoader/net6/MelonLoader.deps.json",
+        "size":  28892,
+        "sha256":  "856679e5955ec6f59008e2e920925301112793bf33587466d3a55cab82fb9eee",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/856679e5955ec6f59008e2e920925301112793bf33587466d3a55cab82fb9eee"
+    },
+    {
+        "path":  "MelonLoader/net6/MelonLoader.dll",
+        "size":  2011648,
+        "sha256":  "bdd43dc0f3893c208c95389b863ab61c967ae14204da0dd8051647e754c8709b",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/bdd43dc0f3893c208c95389b863ab61c967ae14204da0dd8051647e754c8709b"
+    },
+    {
+        "path":  "MelonLoader/net6/MelonLoader.NativeHost.deps.json",
+        "size":  9284,
+        "sha256":  "e9f257473d71b433a64e4e8084522b3388f368b9f27829cfac88dbe82fe1b7db",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/e9f257473d71b433a64e4e8084522b3388f368b9f27829cfac88dbe82fe1b7db"
+    },
+    {
+        "path":  "MelonLoader/net6/MelonLoader.NativeHost.dll",
+        "size":  14336,
+        "sha256":  "66ab84903018c4a10a8a5de45ecea63445ac0d1d0147d6fcb713a91162764b3e",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/66ab84903018c4a10a8a5de45ecea63445ac0d1d0147d6fcb713a91162764b3e"
+    },
+    {
+        "path":  "MelonLoader/net6/MelonLoader.pdb",
+        "size":  239932,
+        "sha256":  "3bffd543d36aed364cba377d6a1daa2e44e50637c0070b60411ac6bdcfd88e8c",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/3bffd543d36aed364cba377d6a1daa2e44e50637c0070b60411ac6bdcfd88e8c"
+    },
+    {
+        "path":  "MelonLoader/net6/MelonLoader.runtimeconfig.json",
+        "size":  395,
+        "sha256":  "d8c6bf06df9cfb54b0828b0986b53e50507fc23a6a52071051ff238eea28ecc4",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/d8c6bf06df9cfb54b0828b0986b53e50507fc23a6a52071051ff238eea28ecc4"
+    },
+    {
+        "path":  "MelonLoader/net6/MelonLoader.xml",
+        "size":  691873,
+        "sha256":  "d0313dd7f017cda53629b02da3ab631d7ce1b5beec2eb1e0476ea2544c84a030",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/d0313dd7f017cda53629b02da3ab631d7ce1b5beec2eb1e0476ea2544c84a030"
+    },
+    {
+        "path":  "MelonLoader/net6/Microsoft.Bcl.AsyncInterfaces.dll",
+        "size":  18736,
+        "sha256":  "f311565f29e9db0038bf712363d0fc2093f434cccd5c570d15d74044ce255b12",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/f311565f29e9db0038bf712363d0fc2093f434cccd5c570d15d74044ce255b12"
+    },
+    {
+        "path":  "MelonLoader/net6/Microsoft.Bcl.Memory.dll",
+        "size":  47928,
+        "sha256":  "b4e28dc3f5564f55296ec462ef29668e4b3e5a66c979b49808af80d9e4821531",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/b4e28dc3f5564f55296ec462ef29668e4b3e5a66c979b49808af80d9e4821531"
+    },
+    {
+        "path":  "MelonLoader/net6/Microsoft.Diagnostics.NETCore.Client.dll",
+        "size":  152136,
+        "sha256":  "d07b58185b94db7764ec6a0954e1e1071488097ab1aeec47f5822a3761c58919",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/d07b58185b94db7764ec6a0954e1e1071488097ab1aeec47f5822a3761c58919"
+    },
+    {
+        "path":  "MelonLoader/net6/Microsoft.Diagnostics.Runtime.dll",
+        "size":  682024,
+        "sha256":  "06f9910c8a37f8d4d758538e6dd307de58bcfb3bb13e83658142c08087a25382",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/06f9910c8a37f8d4d758538e6dd307de58bcfb3bb13e83658142c08087a25382"
+    },
+    {
+        "path":  "MelonLoader/net6/Microsoft.Extensions.Configuration.Abstractions.dll",
+        "size":  32528,
+        "sha256":  "636907558a2633950886b9f97c3732f1e88cf3fc1e31f89c66ab516542f7f289",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/636907558a2633950886b9f97c3732f1e88cf3fc1e31f89c66ab516542f7f289"
+    },
+    {
+        "path":  "MelonLoader/net6/Microsoft.Extensions.Configuration.dll",
+        "size":  48392,
+        "sha256":  "5ac6a0fff2cba99ed8d9f22ff0215f0a87f35d290bf12e5441ec3abf19d93efb",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/5ac6a0fff2cba99ed8d9f22ff0215f0a87f35d290bf12e5441ec3abf19d93efb"
+    },
+    {
+        "path":  "MelonLoader/net6/Microsoft.Extensions.DependencyInjection.Abstractions.dll",
+        "size":  66824,
+        "sha256":  "8dbbc4d07b1fd3f9d6ec9be13c1a619cdc88b5ad0a26392bbff6edeb62e1c942",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/8dbbc4d07b1fd3f9d6ec9be13c1a619cdc88b5ad0a26392bbff6edeb62e1c942"
+    },
+    {
+        "path":  "MelonLoader/net6/Microsoft.Extensions.DependencyInjection.dll",
+        "size":  100616,
+        "sha256":  "aef548883308179109f297aeb30ca8485a88a685afb4084dfa8b72873f57ec03",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/aef548883308179109f297aeb30ca8485a88a685afb4084dfa8b72873f57ec03"
+    },
+    {
+        "path":  "MelonLoader/net6/Microsoft.Extensions.Logging.Abstractions.dll",
+        "size":  70456,
+        "sha256":  "1fc03424101e21d974b007e1f62d9e27d2c925a7729782d6ace287c0d8cc0cca",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/1fc03424101e21d974b007e1f62d9e27d2c925a7729782d6ace287c0d8cc0cca"
+    },
+    {
+        "path":  "MelonLoader/net6/Microsoft.Extensions.Logging.dll",
+        "size":  54064,
+        "sha256":  "011f0bf961fd7e6567bda75cc38484f16c18711c55885a36bbdfe46b46dba028",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/011f0bf961fd7e6567bda75cc38484f16c18711c55885a36bbdfe46b46dba028"
+    },
+    {
+        "path":  "MelonLoader/net6/Microsoft.Extensions.Options.dll",
+        "size":  70960,
+        "sha256":  "d54e0869a366a88cdf670493aad096a66009587d821b9157bb1447394718e058",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/d54e0869a366a88cdf670493aad096a66009587d821b9157bb1447394718e058"
+    },
+    {
+        "path":  "MelonLoader/net6/Microsoft.Extensions.Primitives.dll",
+        "size":  51472,
+        "sha256":  "3cc6ae4739180484c58a7a7fb5f6b1b15528301e758da9ecb04db141824e779a",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/3cc6ae4739180484c58a7a7fb5f6b1b15528301e758da9ecb04db141824e779a"
+    },
+    {
+        "path":  "MelonLoader/net6/Mono.Cecil.dll",
+        "size":  361472,
+        "sha256":  "831dca77470d85cb6ffbea3072daa7a3df5b7c9fcfd9c3f43674a9be99d4bfcf",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/831dca77470d85cb6ffbea3072daa7a3df5b7c9fcfd9c3f43674a9be99d4bfcf"
+    },
+    {
+        "path":  "MelonLoader/net6/Mono.Cecil.Mdb.dll",
+        "size":  39936,
+        "sha256":  "28cb367972bdc1cd43e4006306af2fd96d37f4ed4b239ee90e1dc7237a93af7f",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/28cb367972bdc1cd43e4006306af2fd96d37f4ed4b239ee90e1dc7237a93af7f"
+    },
+    {
+        "path":  "MelonLoader/net6/Mono.Cecil.Pdb.dll",
+        "size":  90112,
+        "sha256":  "a332332633fbcb20e8d50e49b4db7bd1557721417122cf0c5f4c42f2332391d0",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/a332332633fbcb20e8d50e49b4db7bd1557721417122cf0c5f4c42f2332391d0"
+    },
+    {
+        "path":  "MelonLoader/net6/Mono.Cecil.Rocks.dll",
+        "size":  27136,
+        "sha256":  "bf992f3dce364ebcc3200fa7832ef07e20b4e2dbc3a8a6213ce44e3d239db984",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/bf992f3dce364ebcc3200fa7832ef07e20b4e2dbc3a8a6213ce44e3d239db984"
+    },
+    {
+        "path":  "MelonLoader/net6/MonoMod.Backports.dll",
+        "size":  29184,
+        "sha256":  "cdd6e9f7bcdb98d2c002f63bfbe85ae80ea36261190a741e64283d769a6c6502",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/cdd6e9f7bcdb98d2c002f63bfbe85ae80ea36261190a741e64283d769a6c6502"
+    },
+    {
+        "path":  "MelonLoader/net6/MonoMod.dll",
+        "size":  68096,
+        "sha256":  "cfa83184f0cc98ccda1475cd5a62ee83226d0ba63e03b058dbd9ec9a7e40def0",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/cfa83184f0cc98ccda1475cd5a62ee83226d0ba63e03b058dbd9ec9a7e40def0"
+    },
+    {
+        "path":  "MelonLoader/net6/MonoMod.ILHelpers.dll",
+        "size":  4096,
+        "sha256":  "0081403bdcef3340f78c7ccded0be6ae0507b397ee8b9980b44f01bf9f93aed1",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/0081403bdcef3340f78c7ccded0be6ae0507b397ee8b9980b44f01bf9f93aed1"
+    },
+    {
+        "path":  "MelonLoader/net6/MonoMod.RuntimeDetour.dll",
+        "size":  112640,
+        "sha256":  "1b3d55f53cb9f9f2550daed4dfd300b247d71698a0ace82bc7b9ff38d563594f",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/1b3d55f53cb9f9f2550daed4dfd300b247d71698a0ace82bc7b9ff38d563594f"
+    },
+    {
+        "path":  "MelonLoader/net6/MonoMod.Utils.dll",
+        "size":  193024,
+        "sha256":  "72a5b4249985873d7ecb160cbbed7a1e6540a38ee7618c72c64b9cb068c1438a",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/72a5b4249985873d7ecb160cbbed7a1e6540a38ee7618c72c64b9cb068c1438a"
+    },
+    {
+        "path":  "MelonLoader/net6/Newtonsoft.Json.dll",
+        "size":  723368,
+        "sha256":  "a28c251dfe36d881e9e2462e171441b8b0ec156fe3f452602c9149b1b9efe05b",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/a28c251dfe36d881e9e2462e171441b8b0ec156fe3f452602c9149b1b9efe05b"
+    },
+    {
+        "path":  "MelonLoader/net6/System.Configuration.ConfigurationManager.dll",
+        "size":  431376,
+        "sha256":  "77064e278d811b035243774e9ab07cd73317fafeb4d31543a49f485ffe103cc4",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/77064e278d811b035243774e9ab07cd73317fafeb4d31543a49f485ffe103cc4"
+    },
+    {
+        "path":  "MelonLoader/net6/System.Diagnostics.DiagnosticSource.dll",
+        "size":  210232,
+        "sha256":  "9137a2621f11f561d2d70dabc6efdadf1470ae0eab701a74b68cd415b4fbd85c",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/9137a2621f11f561d2d70dabc6efdadf1470ae0eab701a74b68cd415b4fbd85c"
+    },
+    {
+        "path":  "MelonLoader/net6/System.Runtime.CompilerServices.Unsafe.dll",
+        "size":  19232,
+        "sha256":  "60e5957ad8ceddc68650747a71598c0d84c291943c8693135333335d3dbaaf3b",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/60e5957ad8ceddc68650747a71598c0d84c291943c8693135333335d3dbaaf3b"
+    },
+    {
+        "path":  "MelonLoader/net6/System.Security.Cryptography.ProtectedData.dll",
+        "size":  43272,
+        "sha256":  "36f78627daed665491c9955a23e551a32cacfe396578953ccf84ddfd584a8e0b",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/36f78627daed665491c9955a23e551a32cacfe396578953ccf84ddfd584a8e0b"
+    },
+    {
+        "path":  "MelonLoader/net6/System.Security.Permissions.dll",
+        "size":  122680,
+        "sha256":  "ce21bf221ec947744fe0dad11b68a12fd963e73f5dd41407513e55419a7d4bb8",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/ce21bf221ec947744fe0dad11b68a12fd963e73f5dd41407513e55419a7d4bb8"
+    },
+    {
+        "path":  "MelonLoader/net6/Tomlet.dll",
+        "size":  114176,
+        "sha256":  "1d4ba58b6ec7b63a725f20da860462c5cecfed9a0aa561f1859c7968e42f3873",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/1d4ba58b6ec7b63a725f20da860462c5cecfed9a0aa561f1859c7968e42f3873"
+    },
+    {
+        "path":  "MelonLoader/net6/UnityEngine.Il2CppAssetBundleManager.deps.json",
+        "size":  1196,
+        "sha256":  "68d2db43ef84e10a2df05aa0a34fea0e308bd70875d9e8974fe19e1d502c1913",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/68d2db43ef84e10a2df05aa0a34fea0e308bd70875d9e8974fe19e1d502c1913"
+    },
+    {
+        "path":  "MelonLoader/net6/UnityEngine.Il2CppAssetBundleManager.dll",
+        "size":  29696,
+        "sha256":  "eed31c8c3795f2219e1e3e6982ac190eea9f8f2fd7d2319de8f152e6d6e8c7de",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/eed31c8c3795f2219e1e3e6982ac190eea9f8f2fd7d2319de8f152e6d6e8c7de"
+    },
+    {
+        "path":  "MelonLoader/net6/UnityEngine.Il2CppAssetBundleManager.pdb",
+        "size":  16436,
+        "sha256":  "24f2f2ad4f2e13298013087b4d89df0f8cc881b3a2bba42a83a696e83f5c4884",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/24f2f2ad4f2e13298013087b4d89df0f8cc881b3a2bba42a83a696e83f5c4884"
+    },
+    {
+        "path":  "MelonLoader/net6/UnityEngine.Il2CppImageConversionManager.deps.json",
+        "size":  4688,
+        "sha256":  "7ad41ade4daf1965f31a67ef5126dd056a48969bab22a6bef5eb8963f93db2fc",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/7ad41ade4daf1965f31a67ef5126dd056a48969bab22a6bef5eb8963f93db2fc"
+    },
+    {
+        "path":  "MelonLoader/net6/UnityEngine.Il2CppImageConversionManager.dll",
+        "size":  12800,
+        "sha256":  "311f0f73d1ed4db5f16e04024aaa2b2740ed43efd14c10a8ee0c27d9e0f8a91f",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/311f0f73d1ed4db5f16e04024aaa2b2740ed43efd14c10a8ee0c27d9e0f8a91f"
+    },
+    {
+        "path":  "MelonLoader/net6/UnityEngine.Il2CppImageConversionManager.pdb",
+        "size":  12924,
+        "sha256":  "d363ed0e54bfa502e9fb956e949cbd9500693c9054b6ebb1825229ae87baf178",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/d363ed0e54bfa502e9fb956e949cbd9500693c9054b6ebb1825229ae87baf178"
+    },
+    {
+        "path":  "MelonLoader/net6/WebSocketDotNet.dll",
+        "size":  57856,
+        "sha256":  "a98bf044314c909621f9a8007bb70a66a4c4d29f1ced7de599264c797876fa7a",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/a98bf044314c909621f9a8007bb70a66a4c4d29f1ced7de599264c797876fa7a"
+    },
+    {
+        "path":  "Mods/NockMod.dll",
+        "size":  1597952,
+        "sha256":  "ed9b66189a2fd2a7b7915bb7c8dd8b975b821cc12c0e6408a74cad961a8515e8",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/ed9b66189a2fd2a7b7915bb7c8dd8b975b821cc12c0e6408a74cad961a8515e8"
+    },
+    {
+        "path":  "NockMods/_core/core.bundle",
+        "size":  11781589,
+        "sha256":  "a2d26c46d3a8f10ee36b5826c1f6b07167f92ec64d4aa4d8304eb8b83762c428",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/a2d26c46d3a8f10ee36b5826c1f6b07167f92ec64d4aa4d8304eb8b83762c428"
+    },
+    {
+        "path":  "NockMods/_core/menu_font.bundle",
+        "size":  10189,
+        "sha256":  "c7c24953bdefc8385b1d62df2f0de6bb854e6f15b3ff8abeaff43cb2793a6c09",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/c7c24953bdefc8385b1d62df2f0de6bb854e6f15b3ff8abeaff43cb2793a6c09"
+    },
+    {
+        "path":  "NockMods/arena/dark_vibe/audio/dark_vibe_321go.wav",
+        "size":  1056044,
+        "sha256":  "b55a7283c68907b0336feafd28e140d6a10f297b007be9e428410f71346c8e84",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/b55a7283c68907b0336feafd28e140d6a10f297b007be9e428410f71346c8e84"
+    },
+    {
+        "path":  "NockMods/arena/dark_vibe/audio/dark_vibe_arrow_hit_Ab.wav",
+        "size":  651364,
+        "sha256":  "14a4aa9ead22d47bf8af13880162af8a0a34602ff5c5e790aa86f725d223cbb4",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/14a4aa9ead22d47bf8af13880162af8a0a34602ff5c5e790aa86f725d223cbb4"
+    },
+    {
+        "path":  "NockMods/arena/dark_vibe/audio/dark_vibe_bounce.wav",
+        "size":  1631004,
+        "sha256":  "716022482dd210d32f84bd6d7ea09a7959237d5335972e194f9abdf31b57cb99",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/716022482dd210d32f84bd6d7ea09a7959237d5335972e194f9abdf31b57cb99"
+    },
+    {
+        "path":  "NockMods/arena/dark_vibe/audio/dark_vibe_goal.wav",
+        "size":  1809384,
+        "sha256":  "c5ea8c07680768c80b4faa0fa1009edea1dea14a66cf612168f1207ce7aa0695",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/c5ea8c07680768c80b4faa0fa1009edea1dea14a66cf612168f1207ce7aa0695"
+    },
+    {
+        "path":  "NockMods/arena/dark_vibe/audio/dark_vibe_pickup_single.wav",
+        "size":  56820,
+        "sha256":  "de33bbd422a13961f7e979d75f749509b21558e4073369b24f702ea641ed26f1",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/de33bbd422a13961f7e979d75f749509b21558e4073369b24f702ea641ed26f1"
+    },
+    {
+        "path":  "NockMods/arena/dark_vibe/audio/dark_vibe_pickup_three.wav",
+        "size":  601572,
+        "sha256":  "c442d353120db3a28d406d30706cb0ea869d7bf2c15a692375529560cc400352",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/c442d353120db3a28d406d30706cb0ea869d7bf2c15a692375529560cc400352"
+    },
+    {
+        "path":  "NockMods/arena/dark_vibe/content.bundle",
+        "size":  2544957,
+        "sha256":  "878abe8bc469db367160d224187e869bbf77ff274f7e4d7c0809b45bfbbe63d0",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/878abe8bc469db367160d224187e869bbf77ff274f7e4d7c0809b45bfbbe63d0"
+    },
+    {
+        "path":  "NockMods/arena/dark_vibe/manifest.json",
+        "size":  2682,
+        "sha256":  "7e25e21407fbb37cfcab115ada66b237e514dd7c1c050a4aa3a60a84b5d23359",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/7e25e21407fbb37cfcab115ada66b237e514dd7c1c050a4aa3a60a84b5d23359"
+    },
+    {
+        "path":  "NockMods/arena/dark_vibe/thumbnail.png",
+        "size":  35510,
+        "sha256":  "97613164e547bc9bcf75b91d41b39384fa6f875f18d571a79b35d4f087e1c521",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/97613164e547bc9bcf75b91d41b39384fa6f875f18d571a79b35d4f087e1c521"
+    },
+    {
+        "path":  "NockMods/arena/moon/content.bundle",
+        "size":  263327792,
+        "sha256":  "a93a2bae9e8ed191c64f9a4fe855b42ee6f488c1403471e68331da27ad0fe70a",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/a93a2bae9e8ed191c64f9a4fe855b42ee6f488c1403471e68331da27ad0fe70a"
+    },
+    {
+        "path":  "NockMods/arena/moon/manifest.json",
+        "size":  452621,
+        "sha256":  "191648d4d5a0d6ce466e2cc2f47528851a2a7af41c572ecd0242a442567e9689",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/191648d4d5a0d6ce466e2cc2f47528851a2a7af41c572ecd0242a442567e9689"
+    },
+    {
+        "path":  "NockMods/arena/moon/thumbnail.png",
+        "size":  46100,
+        "sha256":  "440ee8eddd8e695e29bcd5442f5e112212e4ca922b72f895501cb4f66790bf93",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/440ee8eddd8e695e29bcd5442f5e112212e4ca922b72f895501cb4f66790bf93"
+    },
+    {
+        "path":  "NockMods/arena/room_43/content.bundle",
+        "size":  69566,
+        "sha256":  "7c9109e0a6b604e6544bcd26c2fd99c168c018c221e67d7de82c8cab5efa5f28",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/7c9109e0a6b604e6544bcd26c2fd99c168c018c221e67d7de82c8cab5efa5f28"
+    },
+    {
+        "path":  "NockMods/arena/room_43/manifest.json",
+        "size":  1666,
+        "sha256":  "dd5daf54a0235f1e73f28141c669e5159b89e134d7e4fea03e34b6836936d94a",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/dd5daf54a0235f1e73f28141c669e5159b89e134d7e4fea03e34b6836936d94a"
+    },
+    {
+        "path":  "NockMods/arena/room_43/thumbnail.png",
+        "size":  34517,
+        "sha256":  "fd0ef8fda6cdceed8a4a11b37277755f7ae466970f93da09ab0f8ac923e93bd1",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/fd0ef8fda6cdceed8a4a11b37277755f7ae466970f93da09ab0f8ac923e93bd1"
+    },
+    {
+        "path":  "NockMods/arena/shinjuku_roof/content.bundle",
+        "size":  132135989,
+        "sha256":  "3901f431fa507d2487a270f329d30875a54935477e1e7b31c12cda56dbae2760",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/3901f431fa507d2487a270f329d30875a54935477e1e7b31c12cda56dbae2760"
+    },
+    {
+        "path":  "NockMods/arena/shinjuku_roof/manifest.json",
+        "size":  1503,
+        "sha256":  "0fb4bf15f9e8419dd258ed329c2a191de15a4f4bad332b4ff91b120f22296659",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/0fb4bf15f9e8419dd258ed329c2a191de15a4f4bad332b4ff91b120f22296659"
+    },
+    {
+        "path":  "NockMods/arena/shinjuku_roof/thumbnail.png",
+        "size":  39922,
+        "sha256":  "0f952ea47c3dce59a8093cfac18b1165bb8764e839e9280412a630620155b674",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/0f952ea47c3dce59a8093cfac18b1165bb8764e839e9280412a630620155b674"
+    },
+    {
+        "path":  "NockMods/arena/sky_tower/content.bundle",
+        "size":  44682780,
+        "sha256":  "9cf344b09b578bbab920472f255f9c5fe21b6b35fcba87927023a2dc3bd0ce7e",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/9cf344b09b578bbab920472f255f9c5fe21b6b35fcba87927023a2dc3bd0ce7e"
+    },
+    {
+        "path":  "NockMods/arena/sky_tower/manifest.json",
+        "size":  1172,
+        "sha256":  "0a3ff42c1ed31edfbfef715cea04f894364f12f0276b0200618b7635ce2f481e",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/0a3ff42c1ed31edfbfef715cea04f894364f12f0276b0200618b7635ce2f481e"
+    },
+    {
+        "path":  "NockMods/arena/sky_tower/thumbnail.png",
+        "size":  39721,
+        "sha256":  "1b7b1b3c570f5d80a5be1ff8be8d60525b37a0b10589e6ee7a89189673420c23",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/1b7b1b3c570f5d80a5be1ff8be8d60525b37a0b10589e6ee7a89189673420c23"
+    },
+    {
+        "path":  "NockMods/background/black_chrome/manifest.json",
+        "size":  377,
+        "sha256":  "b6e36585a84792213469e0de4119895693538b9e7e26dd7b4c4ae3a5750b1935",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/b6e36585a84792213469e0de4119895693538b9e7e26dd7b4c4ae3a5750b1935"
+    },
+    {
+        "path":  "NockMods/background/black_chrome/texture.png",
+        "size":  298167,
+        "sha256":  "f1c53debf4eab36d6049060c9f304f536229c4f6b9fcf0c1b5de2ec6bfbaeab0",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/f1c53debf4eab36d6049060c9f304f536229c4f6b9fcf0c1b5de2ec6bfbaeab0"
+    },
+    {
+        "path":  "NockMods/background/black_chrome/thumbnail.png",
+        "size":  15148,
+        "sha256":  "51de7ffbc37357d27779e4e1cc8b96c81c76e6b595ca5c91edba3d6f99fe917c",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/51de7ffbc37357d27779e4e1cc8b96c81c76e6b595ca5c91edba3d6f99fe917c"
+    },
+    {
+        "path":  "NockMods/background/moon_sky/manifest.json",
+        "size":  407,
+        "sha256":  "9256074091ee92fbecd1f76a3da6c1e7b60e838b7e254ed7fe0a506a1c4401b1",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/9256074091ee92fbecd1f76a3da6c1e7b60e838b7e254ed7fe0a506a1c4401b1"
+    },
+    {
+        "path":  "NockMods/background/moon_sky/texture.png",
+        "size":  539298,
+        "sha256":  "bc97535c7388ed5c9f2f384f0c5142721b4990ca719cfd6b35c3e51382ea8035",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/bc97535c7388ed5c9f2f384f0c5142721b4990ca719cfd6b35c3e51382ea8035"
+    },
+    {
+        "path":  "NockMods/background/moon_sky/thumbnail.png",
+        "size":  22211,
+        "sha256":  "f52e2856fcc4b067dc0b5cfb44b0f9bcd0645dedc9d99bddef427b7955659c9c",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/f52e2856fcc4b067dc0b5cfb44b0f9bcd0645dedc9d99bddef427b7955659c9c"
+    },
+    {
+        "path":  "NockMods/background/sky_tower_sky/manifest.json",
+        "size":  407,
+        "sha256":  "940f0fdc1847daef2378ebdcf04efd24ef9b8957a16dddeb3a4cd813b4f178ad",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/940f0fdc1847daef2378ebdcf04efd24ef9b8957a16dddeb3a4cd813b4f178ad"
+    },
+    {
+        "path":  "NockMods/background/sky_tower_sky/texture.png",
+        "size":  569979,
+        "sha256":  "b89b84ee92f15a950acf382d6492a166769aeea5a57822e036aa152b5f47cca9",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/b89b84ee92f15a950acf382d6492a166769aeea5a57822e036aa152b5f47cca9"
+    },
+    {
+        "path":  "NockMods/background/sky_tower_sky/thumbnail.png",
+        "size":  50915,
+        "sha256":  "d8bea683a8caf522b3cae6ca6513165cc95c96da64124cb92619bf27d154a843",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/d8bea683a8caf522b3cae6ca6513165cc95c96da64124cb92619bf27d154a843"
+    },
+    {
+        "path":  "NockMods/background/space_void/manifest.json",
+        "size":  344,
+        "sha256":  "beb282d47fab1c49a439923336700999dd4bb7bec44af30c47b5600541afbe3d",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/beb282d47fab1c49a439923336700999dd4bb7bec44af30c47b5600541afbe3d"
+    },
+    {
+        "path":  "NockMods/background/space_void/texture.png",
+        "size":  2024761,
+        "sha256":  "844bebe19c459569c9da9984dac3a495fb761099ba26c369ae6df8037a4c02b5",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/844bebe19c459569c9da9984dac3a495fb761099ba26c369ae6df8037a4c02b5"
+    },
+    {
+        "path":  "NockMods/background/space_void/thumbnail.png",
+        "size":  11421,
+        "sha256":  "1dba2cea5ce025a16fdd5ddc64f6435712e7bf99e2e1d056ef00de8a11b4635e",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/1dba2cea5ce025a16fdd5ddc64f6435712e7bf99e2e1d056ef00de8a11b4635e"
+    },
+    {
+        "path":  "NockMods/ball/classic_soccer/content.bundle",
+        "size":  1430509,
+        "sha256":  "4c82d897ae1b6246ac01def86a0a9c666da56a78b2cbaa09b62d27bc0a2ebe2a",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/4c82d897ae1b6246ac01def86a0a9c666da56a78b2cbaa09b62d27bc0a2ebe2a"
+    },
+    {
+        "path":  "NockMods/ball/classic_soccer/manifest.json",
+        "size":  1118,
+        "sha256":  "c1a1e8016694fef0361fb5b65d5ad506c50e3a78014566a5f3c5414c2c582b75",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/c1a1e8016694fef0361fb5b65d5ad506c50e3a78014566a5f3c5414c2c582b75"
+    },
+    {
+        "path":  "NockMods/ball/classic_soccer/thumbnail.png",
+        "size":  81544,
+        "sha256":  "503eb87b8dd50690dda0768e0ef547daf30871bc6ae3837b28c688b84d26bff2",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/503eb87b8dd50690dda0768e0ef547daf30871bc6ae3837b28c688b84d26bff2"
+    },
+    {
+        "path":  "NockMods/ball/ember_glass/content.bundle",
+        "size":  331698,
+        "sha256":  "d1f43bc8004fed00d42d5a6b69678e72c5a5c85bf1cf8804f36100f933731a45",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/d1f43bc8004fed00d42d5a6b69678e72c5a5c85bf1cf8804f36100f933731a45"
+    },
+    {
+        "path":  "NockMods/ball/ember_glass/manifest.json",
+        "size":  1071,
+        "sha256":  "87711e5577207369036c4d689c663c6cb12dc34a2093fbccd969a54e23b8a2a3",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/87711e5577207369036c4d689c663c6cb12dc34a2093fbccd969a54e23b8a2a3"
+    },
+    {
+        "path":  "NockMods/ball/ember_glass/thumbnail.png",
+        "size":  33479,
+        "sha256":  "a34abe87e51ba8f5f77fb2470bd13e3678baa113a81e2bb60a4e08f7bc7eec1e",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/a34abe87e51ba8f5f77fb2470bd13e3678baa113a81e2bb60a4e08f7bc7eec1e"
+    },
+    {
+        "path":  "NockMods/ball/ember_shot/content.bundle",
+        "size":  331685,
+        "sha256":  "fd9df729edd26c3b80f4c97334e9b916e8e569eac98b54d31bac49051e162b05",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/fd9df729edd26c3b80f4c97334e9b916e8e569eac98b54d31bac49051e162b05"
+    },
+    {
+        "path":  "NockMods/ball/ember_shot/manifest.json",
+        "size":  1077,
+        "sha256":  "71b2f408b4d871eea1e21e9ebcb8c6033d456c255d4c20928f16f293bb9477fc",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/71b2f408b4d871eea1e21e9ebcb8c6033d456c255d4c20928f16f293bb9477fc"
+    },
+    {
+        "path":  "NockMods/ball/ember_shot/thumbnail.png",
+        "size":  30757,
+        "sha256":  "76f56d1acca67ad02f1d688dc6cf3c55b91751249c78512eac7e6295a5089376",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/76f56d1acca67ad02f1d688dc6cf3c55b91751249c78512eac7e6295a5089376"
+    },
+    {
+        "path":  "NockMods/ball/led_ball/content.bundle",
+        "size":  69702,
+        "sha256":  "3371d69c89b9c7f0f6a3adefdd44ededcfa52f9850ff3a3deb80755875afff42",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/3371d69c89b9c7f0f6a3adefdd44ededcfa52f9850ff3a3deb80755875afff42"
+    },
+    {
+        "path":  "NockMods/ball/led_ball/manifest.json",
+        "size":  1092,
+        "sha256":  "2bb91b8540bb591c295d86c94ebd7ad82c77ae7436d5e8f9169a51e5cb99d39b",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/2bb91b8540bb591c295d86c94ebd7ad82c77ae7436d5e8f9169a51e5cb99d39b"
+    },
+    {
+        "path":  "NockMods/ball/led_ball/thumbnail.png",
+        "size":  39056,
+        "sha256":  "cbeb1fab44564ddd9a5597577fee27ee7d20f1f230bab5abb8684edd68fd9072",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/cbeb1fab44564ddd9a5597577fee27ee7d20f1f230bab5abb8684edd68fd9072"
+    },
+    {
+        "path":  "NockMods/ball/moon_rocks/content.bundle",
+        "size":  454077,
+        "sha256":  "64f8aa47d4014e4c585a258a0c6f3b264b7c36cefb9219f7589df5f1704f632a",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/64f8aa47d4014e4c585a258a0c6f3b264b7c36cefb9219f7589df5f1704f632a"
+    },
+    {
+        "path":  "NockMods/ball/moon_rocks/manifest.json",
+        "size":  1064,
+        "sha256":  "9f55a993a80ac6b025a1b2774b09806ddc866340752b549bdcac0062eb774498",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/9f55a993a80ac6b025a1b2774b09806ddc866340752b549bdcac0062eb774498"
+    },
+    {
+        "path":  "NockMods/ball/moon_rocks/thumbnail.png",
+        "size":  73425,
+        "sha256":  "4b6bad1b0e85c396836e46ee36fde7bea0a49ed849ef7abb4ff9a9f27ff6fbf5",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/4b6bad1b0e85c396836e46ee36fde7bea0a49ed849ef7abb4ff9a9f27ff6fbf5"
+    },
+    {
+        "path":  "NockMods/ball/plasma_ball/content.bundle",
+        "size":  103818,
+        "sha256":  "93c9f08c79f73fe5d445d58d440dac3ebd3d468ff430f044e1fa3f5738a20925",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/93c9f08c79f73fe5d445d58d440dac3ebd3d468ff430f044e1fa3f5738a20925"
+    },
+    {
+        "path":  "NockMods/ball/plasma_ball/manifest.json",
+        "size":  1107,
+        "sha256":  "ad7c452e6a9a54940e3fd681a0a3da59d09309da4f5358ae364d4a06f70db095",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/ad7c452e6a9a54940e3fd681a0a3da59d09309da4f5358ae364d4a06f70db095"
+    },
+    {
+        "path":  "NockMods/ball/plasma_ball/thumbnail.png",
+        "size":  76060,
+        "sha256":  "16a595870bcc2a3aebb79cafad14c8174f384cdb3bd582b577824bdcaf0021c8",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/16a595870bcc2a3aebb79cafad14c8174f384cdb3bd582b577824bdcaf0021c8"
+    },
+    {
+        "path":  "NockMods/ball/plasma_shard/content.bundle",
+        "size":  80883,
+        "sha256":  "ebad12d8621f300218f5ee30eea9497ead34fafaa18e7a570879f32a44777494",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/ebad12d8621f300218f5ee30eea9497ead34fafaa18e7a570879f32a44777494"
+    },
+    {
+        "path":  "NockMods/ball/plasma_shard/manifest.json",
+        "size":  1090,
+        "sha256":  "e1dde0b87a2f0eafed2c1ceaad222cffc7477d283a27be4b39326946d790c49e",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/e1dde0b87a2f0eafed2c1ceaad222cffc7477d283a27be4b39326946d790c49e"
+    },
+    {
+        "path":  "NockMods/ball/plasma_shard/thumbnail.png",
+        "size":  76060,
+        "sha256":  "16a595870bcc2a3aebb79cafad14c8174f384cdb3bd582b577824bdcaf0021c8",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/16a595870bcc2a3aebb79cafad14c8174f384cdb3bd582b577824bdcaf0021c8"
+    },
+    {
+        "path":  "NockMods/ball/street_soccer/content.bundle",
+        "size":  1441863,
+        "sha256":  "bff0343c60b4f925bf5cfc1ea4e4e9add26d97bf9e3e5ccc5cee8d4121f94b4b",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/bff0343c60b4f925bf5cfc1ea4e4e9add26d97bf9e3e5ccc5cee8d4121f94b4b"
+    },
+    {
+        "path":  "NockMods/ball/street_soccer/manifest.json",
+        "size":  1123,
+        "sha256":  "1ce4c759132ea871caae36f0595736270254d02dd02ab0ba6135ca923fe44f2b",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/1ce4c759132ea871caae36f0595736270254d02dd02ab0ba6135ca923fe44f2b"
+    },
+    {
+        "path":  "NockMods/ball/street_soccer/thumbnail.png",
+        "size":  87151,
+        "sha256":  "6e41e802d8c92afcd5f70883c84b13f37cbfa6a9793b3886819d1d58bb4364fb",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/6e41e802d8c92afcd5f70883c84b13f37cbfa6a9793b3886819d1d58bb4364fb"
+    },
+    {
+        "path":  "NockMods/block/plasma_cube/content.bundle",
+        "size":  98610,
+        "sha256":  "6c1689acb380b05d39792ec61cee0f8219fb309ef06a5777c959c7c3003a9e50",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/6c1689acb380b05d39792ec61cee0f8219fb309ef06a5777c959c7c3003a9e50"
+    },
+    {
+        "path":  "NockMods/block/plasma_cube/manifest.json",
+        "size":  939,
+        "sha256":  "95eedea2c9010a7d1a6f36d118986d7df89c1e063c4bac6744582a8385808d31",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/95eedea2c9010a7d1a6f36d118986d7df89c1e063c4bac6744582a8385808d31"
+    },
+    {
+        "path":  "NockMods/block/plasma_cube/thumbnail.png",
+        "size":  71861,
+        "sha256":  "f132dacd565aef08800bf2f741de847a2c1aaaaef619b7de6fd2a2e0a91db89a",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/f132dacd565aef08800bf2f741de847a2c1aaaaef619b7de6fd2a2e0a91db89a"
+    },
+    {
+        "path":  "NockMods/bow/cyber_sling_black/content.bundle",
+        "size":  1209707,
+        "sha256":  "2312d735d5ca8e311789e308b63535325567447949b9becaa67e98ea5a16407c",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/2312d735d5ca8e311789e308b63535325567447949b9becaa67e98ea5a16407c"
+    },
+    {
+        "path":  "NockMods/bow/cyber_sling_black/manifest.json",
+        "size":  1160,
+        "sha256":  "d5b4421b6614509fc729ac853149da46d8fe0d0dd4c396c90f3e9b361448da88",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/d5b4421b6614509fc729ac853149da46d8fe0d0dd4c396c90f3e9b361448da88"
+    },
+    {
+        "path":  "NockMods/bow/cyber_sling_black/thumbnail.png",
+        "size":  34427,
+        "sha256":  "016558a04bf2b165f76c93f3285b09b649d2306642d76c44e3636f42e9a74835",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/016558a04bf2b165f76c93f3285b09b649d2306642d76c44e3636f42e9a74835"
+    },
+    {
+        "path":  "NockMods/bow/cyber_sling_blue/content.bundle",
+        "size":  1210223,
+        "sha256":  "5c28b0f6e47ce3602834b2300f695312efe95dfdccef2e5b6396e92d58a10140",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/5c28b0f6e47ce3602834b2300f695312efe95dfdccef2e5b6396e92d58a10140"
+    },
+    {
+        "path":  "NockMods/bow/cyber_sling_blue/manifest.json",
+        "size":  1157,
+        "sha256":  "5044acc8330efc877f7cd6031984f46e2f9748c1a0c4e5defafd505f58f7285e",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/5044acc8330efc877f7cd6031984f46e2f9748c1a0c4e5defafd505f58f7285e"
+    },
+    {
+        "path":  "NockMods/bow/cyber_sling_blue/thumbnail.png",
+        "size":  35722,
+        "sha256":  "914fdcafd89e4a279285d41a29879cd4d74284b2bb7de45cbd08624c3209d2a2",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/914fdcafd89e4a279285d41a29879cd4d74284b2bb7de45cbd08624c3209d2a2"
+    },
+    {
+        "path":  "NockMods/bow/cyber_sling_cyan/content.bundle",
+        "size":  1214960,
+        "sha256":  "192cfbff4492e617a4a81b621d6ac65334a0db7dd47861a4b0c741eaa0f2a592",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/192cfbff4492e617a4a81b621d6ac65334a0db7dd47861a4b0c741eaa0f2a592"
+    },
+    {
+        "path":  "NockMods/bow/cyber_sling_cyan/manifest.json",
+        "size":  1157,
+        "sha256":  "befca697cb1cb630c1e7c5e448de7eb4578d3406c444a976be6eb86bab4d69c0",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/befca697cb1cb630c1e7c5e448de7eb4578d3406c444a976be6eb86bab4d69c0"
+    },
+    {
+        "path":  "NockMods/bow/cyber_sling_cyan/thumbnail.png",
+        "size":  36222,
+        "sha256":  "1e20af798b7ad14a8a0824048e2b81cfc7f2a2aec6b26b9d96d303d9458f2f3b",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/1e20af798b7ad14a8a0824048e2b81cfc7f2a2aec6b26b9d96d303d9458f2f3b"
+    },
+    {
+        "path":  "NockMods/bow/cyber_sling_green/content.bundle",
+        "size":  1210215,
+        "sha256":  "aaa88ebe6fe131e96f7b0057592761b70c6ea09957419594cec18282a37aeb36",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/aaa88ebe6fe131e96f7b0057592761b70c6ea09957419594cec18282a37aeb36"
+    },
+    {
+        "path":  "NockMods/bow/cyber_sling_green/manifest.json",
+        "size":  1160,
+        "sha256":  "6a7d58962070befbc4f5740318e6671f4e10315722dd84599d4b8e5fa9799b33",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/6a7d58962070befbc4f5740318e6671f4e10315722dd84599d4b8e5fa9799b33"
+    },
+    {
+        "path":  "NockMods/bow/cyber_sling_green/thumbnail.png",
+        "size":  36197,
+        "sha256":  "3b70b7c4d28a6bd2ae28988f45bafa95087520a9470d76070fab4963ab450711",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/3b70b7c4d28a6bd2ae28988f45bafa95087520a9470d76070fab4963ab450711"
+    },
+    {
+        "path":  "NockMods/bow/cyber_sling_orange/content.bundle",
+        "size":  1212986,
+        "sha256":  "ab38e9c7552f38e4d280e784f065af0cbe3dac3367c506a6a034c35d2d7a169f",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/ab38e9c7552f38e4d280e784f065af0cbe3dac3367c506a6a034c35d2d7a169f"
+    },
+    {
+        "path":  "NockMods/bow/cyber_sling_orange/manifest.json",
+        "size":  1163,
+        "sha256":  "6317a7c10a5f9a44d4802eee0fe8c69e89b92d546e3ecf2e2938ce5ed99b024b",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/6317a7c10a5f9a44d4802eee0fe8c69e89b92d546e3ecf2e2938ce5ed99b024b"
+    },
+    {
+        "path":  "NockMods/bow/cyber_sling_orange/thumbnail.png",
+        "size":  35578,
+        "sha256":  "ed545b510fc2685b6cab50459276cd91c4fc69563a36d7e5c2b9453c683b2662",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/ed545b510fc2685b6cab50459276cd91c4fc69563a36d7e5c2b9453c683b2662"
+    },
+    {
+        "path":  "NockMods/bow/cyber_sling_pink/content.bundle",
+        "size":  1209974,
+        "sha256":  "1e8e88103116790197ea7fe30b15967ad86adfe98f43f263c64948ad16b4d140",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/1e8e88103116790197ea7fe30b15967ad86adfe98f43f263c64948ad16b4d140"
+    },
+    {
+        "path":  "NockMods/bow/cyber_sling_pink/manifest.json",
+        "size":  1157,
+        "sha256":  "ca35756b8c302717755f70cd49a3fd082d56c53161bf40130eb82e50e081a4b6",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/ca35756b8c302717755f70cd49a3fd082d56c53161bf40130eb82e50e081a4b6"
+    },
+    {
+        "path":  "NockMods/bow/cyber_sling_pink/thumbnail.png",
+        "size":  35873,
+        "sha256":  "2e5255157496b39e8ea0ac560e1df7ccc68fcab3e845252081e8df1f88fd19c5",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/2e5255157496b39e8ea0ac560e1df7ccc68fcab3e845252081e8df1f88fd19c5"
+    },
+    {
+        "path":  "NockMods/bow/cyber_sling_purple/content.bundle",
+        "size":  1212295,
+        "sha256":  "207e0ab6e4a4609a4557242dc790b86b0058e3328a980008dc566ba74afd8da7",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/207e0ab6e4a4609a4557242dc790b86b0058e3328a980008dc566ba74afd8da7"
+    },
+    {
+        "path":  "NockMods/bow/cyber_sling_purple/manifest.json",
+        "size":  1128,
+        "sha256":  "e7bf2d63ffdcbf425fd995d637900c91d7ed4cda208e538b2add6d5cd4ff0548",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/e7bf2d63ffdcbf425fd995d637900c91d7ed4cda208e538b2add6d5cd4ff0548"
+    },
+    {
+        "path":  "NockMods/bow/cyber_sling_purple/thumbnail.png",
+        "size":  36297,
+        "sha256":  "c27177f35fd498a72ce8f9721eb1cca8cdd919bd7aa3bef98c4d39e274cd076b",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/c27177f35fd498a72ce8f9721eb1cca8cdd919bd7aa3bef98c4d39e274cd076b"
+    },
+    {
+        "path":  "NockMods/bow/cyber_sling_red/content.bundle",
+        "size":  1214691,
+        "sha256":  "7dcbaed6f4f705da18abdbc401f29a6bd5b7e822373254d5a7c4b3795d9b1eb7",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/7dcbaed6f4f705da18abdbc401f29a6bd5b7e822373254d5a7c4b3795d9b1eb7"
+    },
+    {
+        "path":  "NockMods/bow/cyber_sling_red/manifest.json",
+        "size":  1154,
+        "sha256":  "cd4f367ff287fb765dde12ea11a54920a78977803bc2eed02f892eadb91ad896",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/cd4f367ff287fb765dde12ea11a54920a78977803bc2eed02f892eadb91ad896"
+    },
+    {
+        "path":  "NockMods/bow/cyber_sling_red/thumbnail.png",
+        "size":  35875,
+        "sha256":  "e092bc9219c0a31eda175540f53af9133a32e36bf2cebf73b53314ff1892935f",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/e092bc9219c0a31eda175540f53af9133a32e36bf2cebf73b53314ff1892935f"
+    },
+    {
+        "path":  "NockMods/bow/cyber_sling_white/content.bundle",
+        "size":  1211133,
+        "sha256":  "6d18cdfcba195488764b4694a5dd4f07a2b3194a6c75245f3734a7c902d0f4bf",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/6d18cdfcba195488764b4694a5dd4f07a2b3194a6c75245f3734a7c902d0f4bf"
+    },
+    {
+        "path":  "NockMods/bow/cyber_sling_white/manifest.json",
+        "size":  1151,
+        "sha256":  "56bf5ba812b29f1ae18da73a767c96a4976e9714124cb1d183dc55aab631e53d",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/56bf5ba812b29f1ae18da73a767c96a4976e9714124cb1d183dc55aab631e53d"
+    },
+    {
+        "path":  "NockMods/bow/cyber_sling_white/thumbnail.png",
+        "size":  33842,
+        "sha256":  "2a589af50d79e8cb3cab1e8802478b6cb50a8161900d9f7fdea57e01e3fd105f",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/2a589af50d79e8cb3cab1e8802478b6cb50a8161900d9f7fdea57e01e3fd105f"
+    },
+    {
+        "path":  "NockMods/bow/cyber_sling_yellow/content.bundle",
+        "size":  1216533,
+        "sha256":  "d79ab960b210461ec2aeca7286690e33aa1c726101309c804d153943792e2877",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/d79ab960b210461ec2aeca7286690e33aa1c726101309c804d153943792e2877"
+    },
+    {
+        "path":  "NockMods/bow/cyber_sling_yellow/manifest.json",
+        "size":  1166,
+        "sha256":  "c15a49892df3316ee26bd40be1fb356116debc8bee9cb48a9e585cea7af9e6de",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/c15a49892df3316ee26bd40be1fb356116debc8bee9cb48a9e585cea7af9e6de"
+    },
+    {
+        "path":  "NockMods/bow/cyber_sling_yellow/thumbnail.png",
+        "size":  36168,
+        "sha256":  "38679ae2d081d57244a051e848467313e33fe48cfcc9d7ca682b8438bac1fa41",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/38679ae2d081d57244a051e848467313e33fe48cfcc9d7ca682b8438bac1fa41"
+    },
+    {
+        "path":  "NockMods/bow/plasma_pistol/audio/charge.wav",
+        "size":  96044,
+        "sha256":  "c206d03f2df9ed044763cc28c40993f2350a71764cd09fa4b5d86baa0464a30e",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/c206d03f2df9ed044763cc28c40993f2350a71764cd09fa4b5d86baa0464a30e"
+    },
+    {
+        "path":  "NockMods/bow/plasma_pistol/audio/empty.wav",
+        "size":  28844,
+        "sha256":  "368acc4481e68a7e3c559e4c6a37f5e66cb0f8592348afabadc2c008a7b88ce8",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/368acc4481e68a7e3c559e4c6a37f5e66cb0f8592348afabadc2c008a7b88ce8"
+    },
+    {
+        "path":  "NockMods/bow/plasma_pistol/audio/fire.wav",
+        "size":  76844,
+        "sha256":  "957125a3cd77a8076be1a5f70bc7c6a9c64d367d1d954ffe6fe6546f8a5b38a1",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/957125a3cd77a8076be1a5f70bc7c6a9c64d367d1d954ffe6fe6546f8a5b38a1"
+    },
+    {
+        "path":  "NockMods/bow/plasma_pistol/audio/full.wav",
+        "size":  28844,
+        "sha256":  "b1e8817dcc2b45fe52008d18d95a5d3842e0de9c49451979b0eb5fd6e7f969d6",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/b1e8817dcc2b45fe52008d18d95a5d3842e0de9c49451979b0eb5fd6e7f969d6"
+    },
+    {
+        "path":  "NockMods/bow/plasma_pistol/audio/hold.wav",
+        "size":  192044,
+        "sha256":  "b2ece250cc12a24ada4e031ee8ce2e812a8518207c256543d86b6fc00ed23739",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/b2ece250cc12a24ada4e031ee8ce2e812a8518207c256543d86b6fc00ed23739"
+    },
+    {
+        "path":  "NockMods/bow/plasma_pistol/audio/hover.wav",
+        "size":  192044,
+        "sha256":  "cf8219a358591081aa48c59112e2ef4a572b2f0b4d039dce242032a198e7b276",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/cf8219a358591081aa48c59112e2ef4a572b2f0b4d039dce242032a198e7b276"
+    },
+    {
+        "path":  "NockMods/bow/plasma_pistol/audio/return.wav",
+        "size":  38444,
+        "sha256":  "917e4d31bbe4765a92ccc17f75cfb5531d05751dff8db2b3510603ebb89c9b89",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/917e4d31bbe4765a92ccc17f75cfb5531d05751dff8db2b3510603ebb89c9b89"
+    },
+    {
+        "path":  "NockMods/bow/plasma_pistol/content.bundle",
+        "size":  265126,
+        "sha256":  "d06669934b0118ef78e73d6f004c5e94a6a0cd6589d2ec69ea9c7d88ed726617",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/d06669934b0118ef78e73d6f004c5e94a6a0cd6589d2ec69ea9c7d88ed726617"
+    },
+    {
+        "path":  "NockMods/bow/plasma_pistol/manifest.json",
+        "size":  2570,
+        "sha256":  "493e90923ec39b9df068f3c99dbf7b15d787f900285112ef7b728e9f90ff3e6e",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/493e90923ec39b9df068f3c99dbf7b15d787f900285112ef7b728e9f90ff3e6e"
+    },
+    {
+        "path":  "NockMods/bow/plasma_pistol/thumbnail.png",
+        "size":  44511,
+        "sha256":  "a2e96aca1c5acc3ed6f2402172ad9add9b0f7fe469ce18bc3f29afccc95f2507",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/a2e96aca1c5acc3ed6f2402172ad9add9b0f7fe469ce18bc3f29afccc95f2507"
+    },
+    {
+        "path":  "NockMods/bow/slingshot/content.bundle",
+        "size":  561774,
+        "sha256":  "1895ef46ea308538b57ca6baa046a0b405f0b28e503a94f9b8035598810ebc52",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/1895ef46ea308538b57ca6baa046a0b405f0b28e503a94f9b8035598810ebc52"
+    },
+    {
+        "path":  "NockMods/bow/slingshot/manifest.json",
+        "size":  1104,
+        "sha256":  "c91f71e800db3d9ad12a4476b29336718b309faec713b810fbb29c48f115fa79",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/c91f71e800db3d9ad12a4476b29336718b309faec713b810fbb29c48f115fa79"
+    },
+    {
+        "path":  "NockMods/bow/slingshot/thumbnail.png",
+        "size":  69176,
+        "sha256":  "5fff07592c2081a36b32f290dd091ca808547ead91c04462bc43b2177d30cf17",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/5fff07592c2081a36b32f290dd091ca808547ead91c04462bc43b2177d30cf17"
+    },
+    {
+        "path":  "NockMods/character/glowing_body/content.bundle",
+        "size":  2294138,
+        "sha256":  "759631006a46fcb4b60519f58883280e2e4f72a5df2bb08bf70eb526bcb33d49",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/759631006a46fcb4b60519f58883280e2e4f72a5df2bb08bf70eb526bcb33d49"
+    },
+    {
+        "path":  "NockMods/character/glowing_body/manifest.json",
+        "size":  1442,
+        "sha256":  "7482fb61495b7902f09244e66fe903fc71c9220500c8b9b274ba3d06affdfec9",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/7482fb61495b7902f09244e66fe903fc71c9220500c8b9b274ba3d06affdfec9"
+    },
+    {
+        "path":  "NockMods/character/glowing_body/rig_report.json",
+        "size":  7767,
+        "sha256":  "72c7fe72ee8fe5b7e3f414c0c28fdd7d6ad543dbe18a6550b09ac792e72454de",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/72c7fe72ee8fe5b7e3f414c0c28fdd7d6ad543dbe18a6550b09ac792e72454de"
+    },
+    {
+        "path":  "NockMods/character/glowing_body/thumbnail.png",
+        "size":  76319,
+        "sha256":  "bb56259fb4c4028b9d1fbc9d6f1955227aca20ab252b388551c72b4187514a55",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/bb56259fb4c4028b9d1fbc9d6f1955227aca20ab252b388551c72b4187514a55"
+    },
+    {
+        "path":  "NockMods/character/robot_equaliser/content.bundle",
+        "size":  5338875,
+        "sha256":  "ef6f5f1ff54108759ad185cc5f441587ce92ca874c3d40c64cc069adef3599da",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/ef6f5f1ff54108759ad185cc5f441587ce92ca874c3d40c64cc069adef3599da"
+    },
+    {
+        "path":  "NockMods/character/robot_equaliser/manifest.json",
+        "size":  1164,
+        "sha256":  "3343dbc99fe9eff338df4a4d233d0a5ca4460d4103bda1cac53e1b56b8dca819",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/3343dbc99fe9eff338df4a4d233d0a5ca4460d4103bda1cac53e1b56b8dca819"
+    },
+    {
+        "path":  "NockMods/character/robot_equaliser/rig_report.json",
+        "size":  7902,
+        "sha256":  "35538fd26f42143fb4546c82989c3bb5a7c0ca847bf5d0c31b1ba80c521e5058",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/35538fd26f42143fb4546c82989c3bb5a7c0ca847bf5d0c31b1ba80c521e5058"
+    },
+    {
+        "path":  "NockMods/character/robot_equaliser/thumbnail.png",
+        "size":  80325,
+        "sha256":  "3bc47c347e3031f949e5039cdbd0f9047555df923a66aab6316dedbfe67a2985",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/3bc47c347e3031f949e5039cdbd0f9047555df923a66aab6316dedbfe67a2985"
+    },
+    {
+        "path":  "NockMods/character/robot_iris/content.bundle",
+        "size":  5285727,
+        "sha256":  "42cc4d710b6ef96573d0629275cf23208f54ca49d57379b348048b3248e09e8a",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/42cc4d710b6ef96573d0629275cf23208f54ca49d57379b348048b3248e09e8a"
+    },
+    {
+        "path":  "NockMods/character/robot_iris/manifest.json",
+        "size":  1156,
+        "sha256":  "9379af0012633b48dfaca4d23a73eb0f92fb7e3837b5e21b7c12b95934972d3d",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/9379af0012633b48dfaca4d23a73eb0f92fb7e3837b5e21b7c12b95934972d3d"
+    },
+    {
+        "path":  "NockMods/character/robot_iris/rig_report.json",
+        "size":  7902,
+        "sha256":  "41c61586346eb47c7735286c1acf30212db246aa11e386c7816b7cda1552b5aa",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/41c61586346eb47c7735286c1acf30212db246aa11e386c7816b7cda1552b5aa"
+    },
+    {
+        "path":  "NockMods/character/robot_iris/thumbnail.png",
+        "size":  80427,
+        "sha256":  "551bb75a084ce1325dd89e7f12b2af29b30e61691b1c779116c615e9954f16bc",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/551bb75a084ce1325dd89e7f12b2af29b30e61691b1c779116c615e9954f16bc"
+    },
+    {
+        "path":  "NockMods/character/robot_porthole/content.bundle",
+        "size":  5271760,
+        "sha256":  "643e7c8aad279a26464bfacdb562412ecdaaa20c2f0bf54dd19ee9431340c448",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/643e7c8aad279a26464bfacdb562412ecdaaa20c2f0bf54dd19ee9431340c448"
+    },
+    {
+        "path":  "NockMods/character/robot_porthole/manifest.json",
+        "size":  1161,
+        "sha256":  "297977b745306d0316e2f4dedb04bd08bdf70fc4990dddcb95b5854676ded730",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/297977b745306d0316e2f4dedb04bd08bdf70fc4990dddcb95b5854676ded730"
+    },
+    {
+        "path":  "NockMods/character/robot_porthole/rig_report.json",
+        "size":  7902,
+        "sha256":  "45faf4fa1aa43424426fbba5137a13074cebb7248eff1fc2bae6a24ce93d223b",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/45faf4fa1aa43424426fbba5137a13074cebb7248eff1fc2bae6a24ce93d223b"
+    },
+    {
+        "path":  "NockMods/character/robot_porthole/thumbnail.png",
+        "size":  80501,
+        "sha256":  "3b4ec8fd618294c8d013ce7446a21e5619c154a89a7b2e8996ffaf49d32327e9",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/3b4ec8fd618294c8d013ce7446a21e5619c154a89a7b2e8996ffaf49d32327e9"
+    },
+    {
+        "path":  "NockMods/character/robot_widescreen/content.bundle",
+        "size":  5131134,
+        "sha256":  "0417471b6991f989a4aa4b05a34b8b0f6a17334f0bf77389fa386fbc7331d612",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/0417471b6991f989a4aa4b05a34b8b0f6a17334f0bf77389fa386fbc7331d612"
+    },
+    {
+        "path":  "NockMods/character/robot_widescreen/manifest.json",
+        "size":  1177,
+        "sha256":  "82e769cfffbd1ff4d52528116b835d1159629b103f12c37e7526b239d065393e",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/82e769cfffbd1ff4d52528116b835d1159629b103f12c37e7526b239d065393e"
+    },
+    {
+        "path":  "NockMods/character/robot_widescreen/rig_report.json",
+        "size":  7892,
+        "sha256":  "c38ecda76487ded1f1102acd9f2c89622c93ac3c35ba559f741022d5ee2735ce",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/c38ecda76487ded1f1102acd9f2c89622c93ac3c35ba559f741022d5ee2735ce"
+    },
+    {
+        "path":  "NockMods/character/robot_widescreen/thumbnail.png",
+        "size":  80012,
+        "sha256":  "4c79bea3523288186cc632f2d8303cadd604c50674f3d4411f50b03b68694344",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/4c79bea3523288186cc632f2d8303cadd604c50674f3d4411f50b03b68694344"
+    },
+    {
+        "path":  "NockMods/config.json",
+        "size":  2024,
+        "sha256":  "0b3381df78d32fcf0064246d40b06866a01f7b1b4bb5fb18d07cb053a0a8c997",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/0b3381df78d32fcf0064246d40b06866a01f7b1b4bb5fb18d07cb053a0a8c997"
+    },
+    {
+        "path":  "NockMods/music/dark_vibe_mix/audio/backroom_12_3.ogg",
+        "size":  5008451,
+        "sha256":  "46c59e68eb1084fa12c04e67d58223e196a99a3f7cb89f2cb5eb8857a4edb4e6",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/46c59e68eb1084fa12c04e67d58223e196a99a3f7cb89f2cb5eb8857a4edb4e6"
+    },
+    {
+        "path":  "NockMods/music/dark_vibe_mix/audio/boiler_12.ogg",
+        "size":  4368511,
+        "sha256":  "26b801f11410d10cbaafd29f906cf212a7a06907f05f2257fdcaaad23dadad91",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/26b801f11410d10cbaafd29f906cf212a7a06907f05f2257fdcaaad23dadad91"
+    },
+    {
+        "path":  "NockMods/music/dark_vibe_mix/audio/dont_let_go_v_3.ogg",
+        "size":  3773739,
+        "sha256":  "246cca932c80e3bd226e31ac669610466dcef0bf4d293d1381f64dc5dfe662c8",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/246cca932c80e3bd226e31ac669610466dcef0bf4d293d1381f64dc5dfe662c8"
+    },
+    {
+        "path":  "NockMods/music/dark_vibe_mix/audio/purgatory_12_1_mix_v_3.ogg",
+        "size":  4937284,
+        "sha256":  "57d3f024a06f15d49364a6417f68f9e93d6134c441b8401287d43dfd8653ef3d",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/57d3f024a06f15d49364a6417f68f9e93d6134c441b8401287d43dfd8653ef3d"
+    },
+    {
+        "path":  "NockMods/music/dark_vibe_mix/audio/SEWER.ogg",
+        "size":  2525629,
+        "sha256":  "8a2e1aca704639164c6e46193216f29e51823af6d1acb47d876883bf395e6d72",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/8a2e1aca704639164c6e46193216f29e51823af6d1acb47d876883bf395e6d72"
+    },
+    {
+        "path":  "NockMods/music/dark_vibe_mix/manifest.json",
+        "size":  307,
+        "sha256":  "c27c66a375cc46f30bf417805c8e0b56ef4fae3627da53118b15f094e93b9bcd",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/c27c66a375cc46f30bf417805c8e0b56ef4fae3627da53118b15f094e93b9bcd"
+    },
+    {
+        "path":  "NockMods/music/dark_vibe_mix/thumbnail.png",
+        "size":  72083,
+        "sha256":  "3ee95e9d7cef0600244224f5d3e6cd2a94ceafc92e49fc056eab9ef7d1eb60a0",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/3ee95e9d7cef0600244224f5d3e6cd2a94ceafc92e49fc056eab9ef7d1eb60a0"
+    },
+    {
+        "path":  "NockMods/previews/arena/dark_vibe/centre.jpg",
+        "size":  115935,
+        "sha256":  "57998b36842d4cb18ab7f81d3cc93c512782946137787b182af6218ddd533977",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/57998b36842d4cb18ab7f81d3cc93c512782946137787b182af6218ddd533977"
+    },
+    {
+        "path":  "NockMods/previews/arena/dark_vibe/still_square.jpg",
+        "size":  133658,
+        "sha256":  "4d9fe9682a8235e593a55fa9d8ed7f2f1280df35b7409b8c254107f1f522c7f1",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/4d9fe9682a8235e593a55fa9d8ed7f2f1280df35b7409b8c254107f1f522c7f1"
+    },
+    {
+        "path":  "NockMods/previews/arena/dark_vibe/turn.jpg",
+        "size":  889599,
+        "sha256":  "c9b14ef203f8c0da256c3da7220c406905fd672a79663150fa8c950806c38498",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/c9b14ef203f8c0da256c3da7220c406905fd672a79663150fa8c950806c38498"
+    },
+    {
+        "path":  "NockMods/previews/arena/dark_vibe/turn.json",
+        "size":  111,
+        "sha256":  "b7a893fef5ca47fbfe929a1bcfd53ffc4b5a3bc6d023657cb796fa92e0624183",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/b7a893fef5ca47fbfe929a1bcfd53ffc4b5a3bc6d023657cb796fa92e0624183"
+    },
+    {
+        "path":  "NockMods/previews/arena/moon/centre.jpg",
+        "size":  243671,
+        "sha256":  "124af4aa0d4fc9bd8ef1f5776d0572512d9c120df06d31cca2e5b16f81b0abfd",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/124af4aa0d4fc9bd8ef1f5776d0572512d9c120df06d31cca2e5b16f81b0abfd"
+    },
+    {
+        "path":  "NockMods/previews/arena/moon/still_square.jpg",
+        "size":  191183,
+        "sha256":  "c575d362966a104c73c29d1c45ad0eead6dbad0237104d2f5ec945278d227d8b",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/c575d362966a104c73c29d1c45ad0eead6dbad0237104d2f5ec945278d227d8b"
+    },
+    {
+        "path":  "NockMods/previews/arena/moon/turn.jpg",
+        "size":  1412422,
+        "sha256":  "96f3d0cc009279eb8a093358569d8eff08b255e3f9d37c8470613d66e0ae5ee6",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/96f3d0cc009279eb8a093358569d8eff08b255e3f9d37c8470613d66e0ae5ee6"
+    },
+    {
+        "path":  "NockMods/previews/arena/moon/turn.json",
+        "size":  111,
+        "sha256":  "b7a893fef5ca47fbfe929a1bcfd53ffc4b5a3bc6d023657cb796fa92e0624183",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/b7a893fef5ca47fbfe929a1bcfd53ffc4b5a3bc6d023657cb796fa92e0624183"
+    },
+    {
+        "path":  "NockMods/previews/arena/room_43/centre.jpg",
+        "size":  36564,
+        "sha256":  "8d78282cf9b757a837e48cd58e654f3531215cc404886d48c5c4aa2465b6a3ce",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/8d78282cf9b757a837e48cd58e654f3531215cc404886d48c5c4aa2465b6a3ce"
+    },
+    {
+        "path":  "NockMods/previews/arena/room_43/still_square.jpg",
+        "size":  35810,
+        "sha256":  "e9dd48432ad1499919a0be469c03fc761808c96a2a9739b1b3f4deb2d2f2c3a7",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/e9dd48432ad1499919a0be469c03fc761808c96a2a9739b1b3f4deb2d2f2c3a7"
+    },
+    {
+        "path":  "NockMods/previews/arena/room_43/turn.jpg",
+        "size":  378443,
+        "sha256":  "ba9bcf72c3b1321afd5be10f624e078ca94279cde60c7673cd6806dcb2c83ca1",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/ba9bcf72c3b1321afd5be10f624e078ca94279cde60c7673cd6806dcb2c83ca1"
+    },
+    {
+        "path":  "NockMods/previews/arena/room_43/turn.json",
+        "size":  111,
+        "sha256":  "b7a893fef5ca47fbfe929a1bcfd53ffc4b5a3bc6d023657cb796fa92e0624183",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/b7a893fef5ca47fbfe929a1bcfd53ffc4b5a3bc6d023657cb796fa92e0624183"
+    },
+    {
+        "path":  "NockMods/previews/arena/shinjuku_roof/centre.jpg",
+        "size":  193209,
+        "sha256":  "3cc76565893e7b126b30bcb2266a00ee581425ed1cccf5a68d22a2e8b3baf80b",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/3cc76565893e7b126b30bcb2266a00ee581425ed1cccf5a68d22a2e8b3baf80b"
+    },
+    {
+        "path":  "NockMods/previews/arena/shinjuku_roof/still_square.jpg",
+        "size":  196315,
+        "sha256":  "78ff323e64fbeb68b3b9ac67a80a0fc098bbcda8e1c66b2b654f90b156a0c982",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/78ff323e64fbeb68b3b9ac67a80a0fc098bbcda8e1c66b2b654f90b156a0c982"
+    },
+    {
+        "path":  "NockMods/previews/arena/shinjuku_roof/turn.jpg",
+        "size":  1238490,
+        "sha256":  "5c61b3294e3fe3b99acf46f98f148fdc4a2ab6b92fe8dd947a686a499d1e2b4b",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/5c61b3294e3fe3b99acf46f98f148fdc4a2ab6b92fe8dd947a686a499d1e2b4b"
+    },
+    {
+        "path":  "NockMods/previews/arena/shinjuku_roof/turn.json",
+        "size":  111,
+        "sha256":  "b7a893fef5ca47fbfe929a1bcfd53ffc4b5a3bc6d023657cb796fa92e0624183",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/b7a893fef5ca47fbfe929a1bcfd53ffc4b5a3bc6d023657cb796fa92e0624183"
+    },
+    {
+        "path":  "NockMods/previews/arena/sky_tower/centre.jpg",
+        "size":  180178,
+        "sha256":  "a5fab5389b63898e731ceb44cc2f2721f8c3dba150f56af326bc5d07b997a459",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/a5fab5389b63898e731ceb44cc2f2721f8c3dba150f56af326bc5d07b997a459"
+    },
+    {
+        "path":  "NockMods/previews/arena/sky_tower/still_square.jpg",
+        "size":  173983,
+        "sha256":  "28707d0585b21bb161654b73c585431ea1686fd5ca607f3b8c4334fae77f5e2a",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/28707d0585b21bb161654b73c585431ea1686fd5ca607f3b8c4334fae77f5e2a"
+    },
+    {
+        "path":  "NockMods/previews/arena/sky_tower/turn.jpg",
+        "size":  989347,
+        "sha256":  "8f25e392b41ad7acdb43d18a5ab3f9b712d81848fb3fdc0b555b7c99e475fd09",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/8f25e392b41ad7acdb43d18a5ab3f9b712d81848fb3fdc0b555b7c99e475fd09"
+    },
+    {
+        "path":  "NockMods/previews/arena/sky_tower/turn.json",
+        "size":  111,
+        "sha256":  "b7a893fef5ca47fbfe929a1bcfd53ffc4b5a3bc6d023657cb796fa92e0624183",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/b7a893fef5ca47fbfe929a1bcfd53ffc4b5a3bc6d023657cb796fa92e0624183"
+    },
+    {
+        "path":  "NockMods/previews/ball/classic_soccer/studio.png",
+        "size":  1326301,
+        "sha256":  "ccaa85f1d5b9dfcecc5ab4616a252da8394fbb2145955d184578d2fac741ea7d",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/ccaa85f1d5b9dfcecc5ab4616a252da8394fbb2145955d184578d2fac741ea7d"
+    },
+    {
+        "path":  "NockMods/previews/ball/classic_soccer/studio_card.png",
+        "size":  131241,
+        "sha256":  "d103c46d7614fac9b2c2b2f2a7b2efc6a7a3bca8a30996bdb8767202cc7e61d8",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/d103c46d7614fac9b2c2b2f2a7b2efc6a7a3bca8a30996bdb8767202cc7e61d8"
+    },
+    {
+        "path":  "NockMods/previews/ball/ember_glass/studio.png",
+        "size":  2166316,
+        "sha256":  "4e90a72b196d4822f32cb719dafa83b28548e47cf03d2f632ce77aa27c60f715",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/4e90a72b196d4822f32cb719dafa83b28548e47cf03d2f632ce77aa27c60f715"
+    },
+    {
+        "path":  "NockMods/previews/ball/ember_glass/studio_card.png",
+        "size":  162576,
+        "sha256":  "6c60387f5a2c4443486ba253b8de99e4d18057c99a3075953897ee1087a71ba2",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/6c60387f5a2c4443486ba253b8de99e4d18057c99a3075953897ee1087a71ba2"
+    },
+    {
+        "path":  "NockMods/previews/ball/ember_shot/studio.png",
+        "size":  1541654,
+        "sha256":  "25b0f4cd2f746c7f8532c0f176734de74642117b78b2ed693d4023d201f39d4b",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/25b0f4cd2f746c7f8532c0f176734de74642117b78b2ed693d4023d201f39d4b"
+    },
+    {
+        "path":  "NockMods/previews/ball/ember_shot/studio_card.png",
+        "size":  131246,
+        "sha256":  "775ee0074b0152ff48b23578422f2eb493629e43cfb2b1fab0c3a84ed98bafdd",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/775ee0074b0152ff48b23578422f2eb493629e43cfb2b1fab0c3a84ed98bafdd"
+    },
+    {
+        "path":  "NockMods/previews/ball/led_ball/studio.png",
+        "size":  2011181,
+        "sha256":  "da91e8de8ab4130fa3374b894b750a869a8b473a54ae069927e19f83a3afcb8f",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/da91e8de8ab4130fa3374b894b750a869a8b473a54ae069927e19f83a3afcb8f"
+    },
+    {
+        "path":  "NockMods/previews/ball/led_ball/studio_card.png",
+        "size":  241484,
+        "sha256":  "d739c62978ed00d0b15078aa7ba2728f21ac6674400316f27c0fca7dc09242bc",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/d739c62978ed00d0b15078aa7ba2728f21ac6674400316f27c0fca7dc09242bc"
+    },
+    {
+        "path":  "NockMods/previews/ball/moon_rocks/studio.png",
+        "size":  864729,
+        "sha256":  "bccb3d1a2fb6d5f93fe23a0789c2eb4dcb5b91f84f6f37c98d26e6cac80695b2",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/bccb3d1a2fb6d5f93fe23a0789c2eb4dcb5b91f84f6f37c98d26e6cac80695b2"
+    },
+    {
+        "path":  "NockMods/previews/ball/moon_rocks/studio_card.png",
+        "size":  110226,
+        "sha256":  "3b4c674304a4326f528025926fef082501e28968a24117d0f18ed5e3d69f1d24",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/3b4c674304a4326f528025926fef082501e28968a24117d0f18ed5e3d69f1d24"
+    },
+    {
+        "path":  "NockMods/previews/ball/plasma_ball/studio.png",
+        "size":  1092352,
+        "sha256":  "feacdd39ee577f791549f70b55452861bb3e15e20a0b9d321cad7081b3474e8c",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/feacdd39ee577f791549f70b55452861bb3e15e20a0b9d321cad7081b3474e8c"
+    },
+    {
+        "path":  "NockMods/previews/ball/plasma_ball/studio_card.png",
+        "size":  125733,
+        "sha256":  "68868395882360d514e75b6e8585895bce9946df031ba92ce2f441758dc2a7b6",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/68868395882360d514e75b6e8585895bce9946df031ba92ce2f441758dc2a7b6"
+    },
+    {
+        "path":  "NockMods/previews/ball/plasma_shard/studio.png",
+        "size":  806416,
+        "sha256":  "a08227f02a3ac65ca1ab69f3205827e010421a08a9421dfc851bfc250b2bd2ef",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/a08227f02a3ac65ca1ab69f3205827e010421a08a9421dfc851bfc250b2bd2ef"
+    },
+    {
+        "path":  "NockMods/previews/ball/plasma_shard/studio_card.png",
+        "size":  90445,
+        "sha256":  "c8c605beb0d5fa96cfbceddff114e3b1e8d31cc3f898958fd3b27dac548b2788",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/c8c605beb0d5fa96cfbceddff114e3b1e8d31cc3f898958fd3b27dac548b2788"
+    },
+    {
+        "path":  "NockMods/previews/ball/street_soccer/studio.png",
+        "size":  1755657,
+        "sha256":  "a46566ea04bc155362450d6a605d8b4993b4193bb109688201509a66fb077c03",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/a46566ea04bc155362450d6a605d8b4993b4193bb109688201509a66fb077c03"
+    },
+    {
+        "path":  "NockMods/previews/ball/street_soccer/studio_card.png",
+        "size":  174553,
+        "sha256":  "c8a731b2fbdaafe3d2d524840fc835b294d7d7e932530468ccebae45bf161d30",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/c8a731b2fbdaafe3d2d524840fc835b294d7d7e932530468ccebae45bf161d30"
+    },
+    {
+        "path":  "NockMods/previews/bow/cyber_sling_purple/studio.png",
+        "size":  584300,
+        "sha256":  "e19747f3a3daecf2a4059c89e5d61aab4e004afbde465140b805684243cec605",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/e19747f3a3daecf2a4059c89e5d61aab4e004afbde465140b805684243cec605"
+    },
+    {
+        "path":  "NockMods/previews/bow/cyber_sling_purple/studio_card.png",
+        "size":  59312,
+        "sha256":  "83ad2265bfddc3b52b5f9eba892b50308b034e70f44ffbb6966d5a286f279134",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/83ad2265bfddc3b52b5f9eba892b50308b034e70f44ffbb6966d5a286f279134"
+    },
+    {
+        "path":  "NockMods/previews/bow/cyber_sling_purple/studio_other_side.png",
+        "size":  616606,
+        "sha256":  "958b7de3d6ad845f203302191f4a1da30bae908a79be36040439eb01314a0aea",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/958b7de3d6ad845f203302191f4a1da30bae908a79be36040439eb01314a0aea"
+    },
+    {
+        "path":  "NockMods/previews/bow/cyber_sling_purple/studio_profile.png",
+        "size":  668276,
+        "sha256":  "8805a7bd57429b51c91845a3ba857188e4d1a0ff69f0e5c98a6e418560814798",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/8805a7bd57429b51c91845a3ba857188e4d1a0ff69f0e5c98a6e418560814798"
+    },
+    {
+        "path":  "NockMods/previews/bow/plasma_pistol/studio.png",
+        "size":  840864,
+        "sha256":  "8b318023e339326925440c798e980d1c559bc274ce08be3eb2fb9510cc9a3b4f",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/8b318023e339326925440c798e980d1c559bc274ce08be3eb2fb9510cc9a3b4f"
+    },
+    {
+        "path":  "NockMods/previews/bow/plasma_pistol/studio_card.png",
+        "size":  88337,
+        "sha256":  "6cea07031e09420a19758664bca52f475202a5ed2f9c000e862d251537f86562",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/6cea07031e09420a19758664bca52f475202a5ed2f9c000e862d251537f86562"
+    },
+    {
+        "path":  "NockMods/previews/bow/plasma_pistol/studio_other_side.png",
+        "size":  693199,
+        "sha256":  "56aedf5dbe9fd343533c55ac4936afbe0612f99c3970d653a455bad0fd808b63",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/56aedf5dbe9fd343533c55ac4936afbe0612f99c3970d653a455bad0fd808b63"
+    },
+    {
+        "path":  "NockMods/previews/bow/plasma_pistol/studio_profile.png",
+        "size":  730761,
+        "sha256":  "e2bd0318f750fb395796d394cef27bb36f56cb28b919d1e06a5a6af20d0221bd",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/e2bd0318f750fb395796d394cef27bb36f56cb28b919d1e06a5a6af20d0221bd"
+    },
+    {
+        "path":  "NockMods/previews/bow/slingshot/studio.png",
+        "size":  564174,
+        "sha256":  "8b8ab0cd1a9037fc458d50a2450382b797cb7525ad342daf184533351a30ad54",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/8b8ab0cd1a9037fc458d50a2450382b797cb7525ad342daf184533351a30ad54"
+    },
+    {
+        "path":  "NockMods/previews/bow/slingshot/studio_card.png",
+        "size":  62176,
+        "sha256":  "19068de59abea254c5e8215e2e881ee2cf2fdb88204e22da30f1f9a105a64fc4",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/19068de59abea254c5e8215e2e881ee2cf2fdb88204e22da30f1f9a105a64fc4"
+    },
+    {
+        "path":  "NockMods/previews/bow/slingshot/studio_other_side.png",
+        "size":  522701,
+        "sha256":  "2e09d884ff00beb8557ffd6c2ceab8cf7efb9917ccee3e1154dfe2be3d86425d",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/2e09d884ff00beb8557ffd6c2ceab8cf7efb9917ccee3e1154dfe2be3d86425d"
+    },
+    {
+        "path":  "NockMods/previews/bow/slingshot/studio_profile.png",
+        "size":  599505,
+        "sha256":  "ae074c859257a811a6acbb41656a3044cb3a0ab6b6eb5c5fb71ccb4cc6dfed14",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/ae074c859257a811a6acbb41656a3044cb3a0ab6b6eb5c5fb71ccb4cc6dfed14"
+    },
+    {
+        "path":  "NockMods/previews/character/glowing_body/studio.png",
+        "size":  987930,
+        "sha256":  "905805aafac2cecc5df1eb515a4ccb584b4ced52a3fdc7a05950de724fffafe3",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/905805aafac2cecc5df1eb515a4ccb584b4ced52a3fdc7a05950de724fffafe3"
+    },
+    {
+        "path":  "NockMods/previews/character/glowing_body/studio_card.png",
+        "size":  88394,
+        "sha256":  "272f285bb7445c9976c0544bf894f86ac9f2b5ee4720fbc2e751d128bd2eaa8d",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/272f285bb7445c9976c0544bf894f86ac9f2b5ee4720fbc2e751d128bd2eaa8d"
+    },
+    {
+        "path":  "NockMods/previews/character/glowing_body/studio_front.png",
+        "size":  1057533,
+        "sha256":  "efdb23cdc3d2f578ea22547fbd7d0003ff100ac7005d6e8fc4a182335a8805d8",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/efdb23cdc3d2f578ea22547fbd7d0003ff100ac7005d6e8fc4a182335a8805d8"
+    },
+    {
+        "path":  "NockMods/previews/character/glowing_body/studio_side.png",
+        "size":  620553,
+        "sha256":  "23258d1c9b0d39578622e7014cd7217bdaeac44a056ad624c6c84536fb3ab92c",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/23258d1c9b0d39578622e7014cd7217bdaeac44a056ad624c6c84536fb3ab92c"
+    },
+    {
+        "path":  "NockMods/previews/character/robot_equaliser/studio.png",
+        "size":  537148,
+        "sha256":  "c504362984b86fb87229fad2592c327a2d5a5d8ad3243557e0806358252753a8",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/c504362984b86fb87229fad2592c327a2d5a5d8ad3243557e0806358252753a8"
+    },
+    {
+        "path":  "NockMods/previews/character/robot_equaliser/studio_card.png",
+        "size":  58666,
+        "sha256":  "ab35d3dddc10aafe72c26105311aac67620ea875d8443a833600ee897abbfa3b",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/ab35d3dddc10aafe72c26105311aac67620ea875d8443a833600ee897abbfa3b"
+    },
+    {
+        "path":  "NockMods/previews/character/robot_equaliser/studio_front.png",
+        "size":  529471,
+        "sha256":  "b30882e45bf3a53707d1adfe383d765bd4f86bd3e94b53565be7765a36b1b4f7",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/b30882e45bf3a53707d1adfe383d765bd4f86bd3e94b53565be7765a36b1b4f7"
+    },
+    {
+        "path":  "NockMods/previews/character/robot_equaliser/studio_side.png",
+        "size":  364793,
+        "sha256":  "d1a779938006d81eb100ba68b7e3a00c914fe77ea81c268a06d8b49c54f35e14",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/d1a779938006d81eb100ba68b7e3a00c914fe77ea81c268a06d8b49c54f35e14"
+    },
+    {
+        "path":  "NockMods/previews/character/robot_iris/studio.png",
+        "size":  545987,
+        "sha256":  "fab0045575122a2356ec1347fe838e2ab635f8f5c4e8dbec257460d74db96d98",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/fab0045575122a2356ec1347fe838e2ab635f8f5c4e8dbec257460d74db96d98"
+    },
+    {
+        "path":  "NockMods/previews/character/robot_iris/studio_card.png",
+        "size":  59285,
+        "sha256":  "7a3fa4fe2acd0ffc2e57af05985afd54eeecce2946c8ded7e083c42d91df70dc",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/7a3fa4fe2acd0ffc2e57af05985afd54eeecce2946c8ded7e083c42d91df70dc"
+    },
+    {
+        "path":  "NockMods/previews/character/robot_iris/studio_front.png",
+        "size":  534524,
+        "sha256":  "962980689f3e1c759463e17c72f7068264ad5e8898b5d665b62e989acdb05c74",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/962980689f3e1c759463e17c72f7068264ad5e8898b5d665b62e989acdb05c74"
+    },
+    {
+        "path":  "NockMods/previews/character/robot_iris/studio_side.png",
+        "size":  363566,
+        "sha256":  "159b80ce6943f53062319f364ae10739b86f5f5b23658c681a700e7faecbb941",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/159b80ce6943f53062319f364ae10739b86f5f5b23658c681a700e7faecbb941"
+    },
+    {
+        "path":  "NockMods/previews/character/robot_porthole/studio.png",
+        "size":  537380,
+        "sha256":  "620617b795d4b1ef014ad823f75029f93c4a6c3cdd052d66c07fa7ca143e9f2a",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/620617b795d4b1ef014ad823f75029f93c4a6c3cdd052d66c07fa7ca143e9f2a"
+    },
+    {
+        "path":  "NockMods/previews/character/robot_porthole/studio_card.png",
+        "size":  58573,
+        "sha256":  "190fb528831d486da26feaf14c76c02359f372641015808390506ef283c47766",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/190fb528831d486da26feaf14c76c02359f372641015808390506ef283c47766"
+    },
+    {
+        "path":  "NockMods/previews/character/robot_porthole/studio_front.png",
+        "size":  527335,
+        "sha256":  "f5cbad9e95252f478c08c48f263d53d2d12fc7dacc1301d39a09d392b133e2a1",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/f5cbad9e95252f478c08c48f263d53d2d12fc7dacc1301d39a09d392b133e2a1"
+    },
+    {
+        "path":  "NockMods/previews/character/robot_porthole/studio_side.png",
+        "size":  361674,
+        "sha256":  "99eeea9d7f93254feb86f779d7ce84ff7928ea3d63537897240347389716aaaa",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/99eeea9d7f93254feb86f779d7ce84ff7928ea3d63537897240347389716aaaa"
+    },
+    {
+        "path":  "NockMods/previews/character/robot_widescreen/studio.png",
+        "size":  524513,
+        "sha256":  "4a415d6f39d723a8c82cdeaea35739e18be63df488bd0083cb74b374d9e1f8d8",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/4a415d6f39d723a8c82cdeaea35739e18be63df488bd0083cb74b374d9e1f8d8"
+    },
+    {
+        "path":  "NockMods/previews/character/robot_widescreen/studio_card.png",
+        "size":  57890,
+        "sha256":  "4494fbac899102ff3bfc6a02b77448f40773d39a5f27ae6aefc25129ee14870e",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/4494fbac899102ff3bfc6a02b77448f40773d39a5f27ae6aefc25129ee14870e"
+    },
+    {
+        "path":  "NockMods/previews/character/robot_widescreen/studio_front.png",
+        "size":  514245,
+        "sha256":  "a15b90223227f91f715c39337ef243edbd6f13f40c5ec9e3623d31115f4ebcc7",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/a15b90223227f91f715c39337ef243edbd6f13f40c5ec9e3623d31115f4ebcc7"
+    },
+    {
+        "path":  "NockMods/previews/character/robot_widescreen/studio_side.png",
+        "size":  348209,
+        "sha256":  "443292b596f4bf0633c5fd22880565aa61e2855bf53d52f7879014ad0fced239",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/443292b596f4bf0633c5fd22880565aa61e2855bf53d52f7879014ad0fced239"
+    },
+    {
+        "path":  "READ ME.txt",
+        "size":  414,
+        "sha256":  "527c6e606e3ed0738c2c1272d6af3856c3b97256dfbd41caf3004172c6f3f4f4",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/527c6e606e3ed0738c2c1272d6af3856c3b97256dfbd41caf3004172c6f3f4f4"
+    },
+    {
+        "path":  "UserData/NockMod/sound-names.json",
+        "size":  13766,
+        "sha256":  "bd008d326dd6d383a115faa3dc624cf1b569fcf65dc218840102a52d1b99df0c",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/bd008d326dd6d383a115faa3dc624cf1b569fcf65dc218840102a52d1b99df0c"
+    },
+    {
+        "path":  "UserData/NockMod/sounds/AU_BTH_synth_pluck_one_shot_open_E.wav",
+        "size":  671432,
+        "sha256":  "5fc7525571db15bee243a9ce63543c606a04617aa0e07aabe80a0d3d4340237c",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/5fc7525571db15bee243a9ce63543c606a04617aa0e07aabe80a0d3d4340237c"
+    },
+    {
+        "path":  "UserData/NockMod/sounds/countdown_321go.wav",
+        "size":  786744,
+        "sha256":  "aa8c8d349954ec6a3e7afec441dfb99eaf1bb33f7ef089b797bceaecef495261",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/aa8c8d349954ec6a3e7afec441dfb99eaf1bb33f7ef089b797bceaecef495261"
+    },
+    {
+        "path":  "UserData/NockMod/sounds/dark_vibe_321go.wav",
+        "size":  1056044,
+        "sha256":  "b55a7283c68907b0336feafd28e140d6a10f297b007be9e428410f71346c8e84",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/b55a7283c68907b0336feafd28e140d6a10f297b007be9e428410f71346c8e84"
+    },
+    {
+        "path":  "UserData/NockMod/sounds/dark_vibe_arrow_hit_Ab.wav",
+        "size":  651364,
+        "sha256":  "14a4aa9ead22d47bf8af13880162af8a0a34602ff5c5e790aa86f725d223cbb4",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/14a4aa9ead22d47bf8af13880162af8a0a34602ff5c5e790aa86f725d223cbb4"
+    },
+    {
+        "path":  "UserData/NockMod/sounds/dark_vibe_bounce.wav",
+        "size":  1631004,
+        "sha256":  "716022482dd210d32f84bd6d7ea09a7959237d5335972e194f9abdf31b57cb99",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/716022482dd210d32f84bd6d7ea09a7959237d5335972e194f9abdf31b57cb99"
+    },
+    {
+        "path":  "UserData/NockMod/sounds/dark_vibe_goal.wav",
+        "size":  1809384,
+        "sha256":  "c5ea8c07680768c80b4faa0fa1009edea1dea14a66cf612168f1207ce7aa0695",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/c5ea8c07680768c80b4faa0fa1009edea1dea14a66cf612168f1207ce7aa0695"
+    },
+    {
+        "path":  "UserData/NockMod/sounds/dark_vibe_pickup_single.wav",
+        "size":  56820,
+        "sha256":  "de33bbd422a13961f7e979d75f749509b21558e4073369b24f702ea641ed26f1",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/de33bbd422a13961f7e979d75f749509b21558e4073369b24f702ea641ed26f1"
+    },
+    {
+        "path":  "UserData/NockMod/sounds/dark_vibe_pickup_three.wav",
+        "size":  601572,
+        "sha256":  "c442d353120db3a28d406d30706cb0ea869d7bf2c15a692375529560cc400352",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/c442d353120db3a28d406d30706cb0ea869d7bf2c15a692375529560cc400352"
+    },
+    {
+        "path":  "UserData/NockMod/sound-swaps.json",
+        "size":  1924,
+        "sha256":  "300d12d2db05b20dbfcaa88708dc5cc81fe1e4985a76ac4d6084208540995819",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/300d12d2db05b20dbfcaa88708dc5cc81fe1e4985a76ac4d6084208540995819"
+    },
+    {
+        "path":  "UserLibs/NockAudio.dll",
+        "size":  16384,
+        "sha256":  "0ac6af4c5c1fcca07989fe63549eccaa1d551a10a77139f427a42c339002f6e0",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/0ac6af4c5c1fcca07989fe63549eccaa1d551a10a77139f427a42c339002f6e0"
+    },
+    {
+        "path":  "UserLibs/NockPack.dll",
+        "size":  487936,
+        "sha256":  "4f574cd9ace679a7c733be10c3c55f02a3d898bacce217f2e649b34e513020cd",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/4f574cd9ace679a7c733be10c3c55f02a3d898bacce217f2e649b34e513020cd"
+    },
+    {
+        "path":  "UserLibs/NVorbis.dll",
+        "size":  81408,
+        "sha256":  "d4fd7a6a7b8672b30f77de08c0256dbcbd0d3eee07b78554ebce97741aa7a819",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/d4fd7a6a7b8672b30f77de08c0256dbcbd0d3eee07b78554ebce97741aa7a819"
+    },
+    {
+        "path":  "version.dll",
+        "size":  11057664,
+        "sha256":  "0ce7a4e530c7f83f172a2c44aed45eedb3bdcf06b83760f143a0fba6885fa929",
+        "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261208-2101/0ce7a4e530c7f83f172a2c44aed45eedb3bdcf06b83760f143a0fba6885fa929"
+    }
+]
