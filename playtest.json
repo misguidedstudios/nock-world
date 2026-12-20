@@ -1,17 +1,17 @@
 {
-    "rev":  "Nock World Rev 1.12 playtest, 19 Dec 2026 19:53",
-    "zip":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261219-1953/playtest-20261219-1953.zip",
-    "size":  535084061,
-    "sha256":  "b9538c148293a399404ebf4bb198c24a5daa528394b6ef1ac4e147188916ada2",
-    "notes":  "https://github.com/misguidedstudios/nock-world/releases/tag/playtest-20261219-1953",
+    "rev":  "Nock World Rev 1.13 playtest, 19 Dec 2026 21:55",
+    "zip":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261219-2155/playtest-20261219-2155.zip",
+    "size":  535109749,
+    "sha256":  "271ad564b0755fa85e8423c2f9699780a58a6c15c8762fbf8364455719ab5f28",
+    "notes":  "https://github.com/misguidedstudios/nock-world/releases/tag/playtest-20261219-2155",
     "hub":  {
-                "version":  "1.1.352.1194",
-                "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261219-1953/NockWorldHub.exe",
-                "sha256":  "59bfc8654d4ec0de538fba04758d343972714515f549406ebe7d030ab8341198",
-                "size":  164417025
+                "version":  "1.1.352.1316",
+                "url":  "https://github.com/misguidedstudios/nock-world/releases/download/playtest-20261219-2155/NockWorldHub.exe",
+                "sha256":  "efd054efef4428654a681fc3a6eb0f505dfd5e2b1e852f1cd164c5dd9f87875e",
+                "size":  164431873
             },
     "files":  {
-                  "url":  "https://raw.githubusercontent.com/misguidedstudios/nock-world/main/files/playtest-20261219-1953.json",
-                  "sha256":  "fd08e468c68cfb1bd74a4615686ddbc42897e3aa5e9338313b5c943d4caaf9d3"
+                  "url":  "https://raw.githubusercontent.com/misguidedstudios/nock-world/main/files/playtest-20261219-2155.json",
+                  "sha256":  "c4b7875421863306ae8da58652920c8a57a552a9f77515f3dc35c9c3f10d6662"
               }
 }
